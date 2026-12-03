@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 52 - La spesa al mercato rionale in inverno",
+  "titulo": "Sfida Quotidiana: La spesa al mercato rionale in inverno (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è lunedì 11 gennaio. Al mercato rionale del quartiere i banchi offrono arance siciliane, finocchi freschi, cavoli e zucche di stagione.",
+    "Stamattina Elena è uscita presto con la sua borsa di tela e ha comprato due chili di arance rosse per preparare spremute ricche di vitamine.",
+    "I nutrizionisti consigliano che in inverno si mangino più frutta e verdura di stagione per affrontare meglio il freddo di gennaio.",
+    "Quando il fruttivendolo pesa le arance migliori per una cliente fedele, gliele mette da parte con cura e aggiunge sempre un limone profumato.",
+    "Il mercato rionale mantiene vivo il legame diretto tra territorio e tavola, orientando le scelte alimentari verso la stagionalità e la filiera corta.",
+    "In un'epoca dominata dalla grande distribuzione standardizzata, il mercato all'aperto persiste come presidio di biodiversità gastronomica e socialità di vicinato."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa offrono i banchi del mercato rionale l'11 gennaio?",
+      "opciones": [
+        "Arance siciliane, finocchi freschi, cavoli e zucche.",
+        "Angurie, pesche e fragole estive.",
+        "Libri usati e dischi in vinile."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'i banchi offrono arance siciliane, finocchi freschi, cavoli e zucche di stagione.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha comprato Elena stamattina al mercato?",
+      "opciones": [
+        "Un cappotto pesante e due sciarpe.",
+        "Due chili di arance rosse per preparare spremute.",
+        "Tre scatole di biscotti al cioccolato."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'ha comprato due chili di arance rosse per preparare spremute ricche di vitamine.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa consigliano i nutrizionisti in inverno?",
+      "opciones": [
+        "Che si mangino più frutta e verdura di stagione.",
+        "Che si beva soltanto acqua ghiacciata.",
+        "Che si evitino completamente gli agrumi."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'consigliano che in inverno si mangino più frutta e verdura di stagione'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il fruttivendolo quando pesa le arance migliori per una cliente fedele?",
+      "opciones": [
+        "Gliele mette da parte con cura e aggiunge sempre un limone profumato.",
+        "Le lascia cadere per terra senza raccoglierle.",
+        "Le vende a un prezzo doppio del normale."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'gliele mette da parte con cura e aggiunge sempre un limone profumato.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Verso che cosa orienta le scelte alimentari il mercato rionale?",
+      "opciones": [
+        "Verso la stagionalità e la filiera corta.",
+        "Verso i prodotti surgelati importati da lontano.",
+        "Verso il consumo esclusivo di piatti pronti."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'orientando le scelte alimentari verso la stagionalità e la filiera corta.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Come viene definito il mercato all'aperto rispetto alla grande distribuzione?",
+      "opciones": [
+        "Come un presidio di biodiversità gastronomica e socialità di vicinato.",
+        "Come un residuo folkloristico privo di utilità economica.",
+        "Come un sistema chiuso riservato ai ristoratori."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'persiste come presidio di biodiversità gastronomica e socialità di vicinato.'"
+    }
+  ]
+}

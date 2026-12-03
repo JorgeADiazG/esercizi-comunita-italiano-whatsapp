@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 42 - Primo gennaio: Capodanno in Italia",
+  "titulo": "Sfida Quotidiana: Primo gennaio: Capodanno in Italia (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è venerdì primo gennaio 2027, il giorno di Capodanno! Le famiglie italiane dormono fino a tardi, preparano un buon caffè e pranzano insieme a casa.",
+    "Ieri sera, a mezzanotte, molti italiani hanno mangiato le lenticchie con il cotechino perché, secondo la tradizione, portano fortuna e soldi per tutto l'anno nuovo.",
+    "Non importa quanto una persona sia impegnata: tutti sperano che il nuovo anno porti salute, serenità e nuove occasioni per stare con le persone care.",
+    "Quando qualcuno riceve un messaggio di auguri da un vecchio amico, spesso glielo risponde subito con una chiamata per raccontarsi le novità delle feste.",
+    "Il primo giorno dell'anno sospende per qualche ora il ritmo frenetico della quotidianità, offrendo uno spazio di tregua in cui rimettere in ordine le priorità.",
+    "Nella simbologia augurale della tavola italiana di Capodanno, il consumo rituale dei legumi traduce in gesto conviviale l'auspicio di prosperità e continuità materiale."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molte famiglie italiane la mattina del primo gennaio?",
+      "opciones": [
+        "Dormono fino a tardi e preparano un buon caffè.",
+        "Vanno a scuola presto la mattina.",
+        "Lavorano in ufficio tutto il giorno."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'Le famiglie italiane dormono fino a tardi, preparano un buon caffè e pranzano insieme a casa.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché gli italiani hanno mangiato le lenticchie a mezzanotte?",
+      "opciones": [
+        "Perché non avevano altri piatti in cucina.",
+        "Perché secondo la tradizione portano fortuna e soldi.",
+        "Perché è un dolce tipico di Carnevale."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'molti italiani hanno mangiato le lenticchie con il cotechino perché, secondo la tradizione, portano fortuna e soldi'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sperano tutti per il nuovo anno?",
+      "opciones": [
+        "Che porti salute, serenità e nuove occasioni.",
+        "Che non ci siano mai giorni di festa.",
+        "Che tutti restino sempre lontani da casa."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'tutti sperano che il nuovo anno porti salute, serenità e nuove occasioni'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa succede spesso quando qualcuno riceve gli auguri da un vecchio amico?",
+      "opciones": [
+        "Ignora il messaggio fino all'estate.",
+        "Gli risponde subito con una chiamata per raccontarsi le novità.",
+        "Cancella il numero dalla rubrica."
+      ],
+      "correcta": 1,
+      "explicacion": "Cuarto párrafo (B2): 'spesso glielo risponde subito con una chiamata per raccontarsi le novità delle feste'."
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa offre il primo giorno dell'anno rispetto al ritmo quotidiano?",
+      "opciones": [
+        "Uno spazio di tregua per rimettere in ordine le priorità.",
+        "Un aumento immediato degli impegni lavorativi.",
+        "La fine definitiva di ogni abitudine familiare."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'offrendo uno spazio di tregua in cui rimettere in ordine le priorità'."
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che valore assume il consumo rituale dei legumi sulla tavola di Capodanno?",
+      "opciones": [
+        "Traduce in gesto conviviale l'auspicio di prosperità e continuità materiale.",
+        "Sostituisce qualsiasi forma di saluto verbale tra i commensali.",
+        "Indica una restrizione alimentare obbligatoria per legge."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'traduce in gesto conviviale l'auspicio di prosperità e continuità materiale'."
+    }
+  ]
+}

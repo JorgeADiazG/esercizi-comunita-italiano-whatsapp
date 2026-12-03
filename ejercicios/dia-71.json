@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 71 - La Fiera di Sant'Orso: artigianato in legno ad Aosta",
+  "titulo": "Sfida Quotidiana: La Fiera di Sant'Orso ad Aosta (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è sabato 30 gennaio. Nel centro storico di Aosta inizia la millenaria Fiera di Sant'Orso: oltre mille artigiani espongono sculture e oggetti in legno lungo le vie della città.",
+    "Nei mesi scorsi gli scultori valdostani hanno lavorato il legno di noce e di tiglio nelle loro botteghe per presentare opere uniche alla fiera.",
+    "Gli organizzatori sperano che migliaia di visitatori passeggino tra i banchi e apprezzino il valore del lavoro fatto a mano.",
+    "Se un visitatore si ferma ad ammirare una 'grolla', la tradizionale coppa dell'amicizia in legno, l'artigiano gliela mostra spiegando come si beve il caffè alla valdostana.",
+    "La Fiera di Sant'Orso celebra da più di mille anni il legame profondo tra la comunità alpina, i materiali del bosco e la trasmissione dei mestieri antichi.",
+    "Sopravvissuta ininterrottamente dal Medioevo, questa manifestazione costituisce un patrimonio vivente dell'artigianato alpino, in cui tecnica manuale e identità territoriale coincidono."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa espongono oltre mille artigiani ad Aosta il 30 gennaio?",
+      "opciones": [
+        "Sculture e oggetti in legno lungo le vie della città.",
+        "Automobili sportive e motociclette.",
+        "Computer e telefoni cellulari."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'oltre mille artigiani espongono sculture e oggetti in legno lungo le vie della città.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno lavorato negli ultimi mesi gli scultori valdostani nelle loro botteghe?",
+      "opciones": [
+        "Il legno di noce e di tiglio per presentare opere uniche.",
+        "Il vetro soffiato per lampadari veneziani.",
+        "La ceramica dipinta per piastrelle marine."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno lavorato il legno di noce e di tiglio nelle loro botteghe per presentare opere uniche alla fiera.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sperano gli organizzatori della fiera?",
+      "opciones": [
+        "Che migliaia di visitatori passeggino tra i banchi e apprezzino il lavoro fatto a mano.",
+        "Che nessuno compri nessun oggetto durante i due giorni.",
+        "Che la fiera si svolga interamente online."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'sperano che migliaia di visitatori passeggino tra i banchi e apprezzino il valore del lavoro fatto a mano.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa l'artigiano se un visitatore ammira una 'grolla'?",
+      "opciones": [
+        "Gliela mostra spiegando come si beve il caffè alla valdostana.",
+        "Gli dice che non si può toccare né guardare.",
+        "La nasconde subito sotto il tavolo."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'l'artigiano gliela mostra spiegando come si beve il caffè alla valdostana.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Quale legame celebra da più di mille anni la Fiera di Sant'Orso?",
+      "opciones": [
+        "Il legame tra la comunità alpina, i materiali del bosco e la trasmissione dei mestieri antichi.",
+        "Il commercio marittimo tra la Sicilia e la Grecia.",
+        "L'industria tessile delle grandi pianure."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'celebra da più di mille anni il legame profondo tra la comunità alpina, i materiali del bosco e la trasmissione dei mestieri antichi.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa coincide nella Fiera di Sant'Orso secondo l'ultimo paragrafo?",
+      "opciones": [
+        "Tecnica manuale e identità territoriale in un patrimonio vivente dal Medioevo.",
+        "Produzione industriale e commercio digitale internazionale.",
+        "Architettura barocca e musica operistica."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'costituisce un patrimonio vivente dell'artigianato alpino, in cui tecnica manuale e identità territoriale coincidono.'"
+    }
+  ]
+}

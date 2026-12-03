@@ -1,0 +1,82 @@
+{
+  "actividad": "Reto 44 - L'anno che verrà (Lucio Dalla)",
+  "titulo": "Sfida Musicale: L'anno che verrà (A1 → C2)",
+  "modo": "musica_y_texto",
+  "youtubeId": "UAGJEym15Us",
+  "parrafos": [
+    "Oggi è domenica 3 gennaio. Ascolta la canzone 'L'anno che verrà' di Lucio Dalla: un uomo scrive una lettera a un amico lontano mentre inizia un nuovo anno.",
+    "Nella canzone l'anno vecchio è finito e la gente ha aspettato a lungo una grande trasformazione piena di speranza e di luce.",
+    "Anche se la realtà intorno sembra difficile, il protagonista spera che il nuovo anno porti allegria e che le persone tornino a parlare insieme.",
+    "Quando ha una bella notizia da condividere con il suo amico, gliela scrive subito nella lettera per strappargli un sorriso nonostante la distanza.",
+    "Con un tono insieme ironico e affettuoso, Lucio Dalla trasforma il bilancio di fine anno in una riflessione sull'importanza di restare presenti nel proprio tempo.",
+    "Pubblicato nel 1979, il brano coniuga l'epistola privata e la cronaca civile, elevando l'attesa del futuro a un atto di lucida resistenza poetica."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. A chi scrive una lettera il protagonista della canzone?",
+      "opciones": [
+        "A un amico lontano.",
+        "Al direttore di un albergo.",
+        "A un insegnante di matematica."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'un uomo scrive una lettera a un amico lontano'."
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha aspettato a lungo la gente nella canzone?",
+      "opciones": [
+        "Una grande trasformazione piena di speranza.",
+        "La chiusura di tutti i teatri.",
+        "Un biglietto del treno sbagliato."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'la gente ha aspettato a lungo una grande trasformazione piena di speranza'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa spera il protagonista per il nuovo anno?",
+      "opciones": [
+        "Che porti allegria e che le persone tornino a parlare insieme.",
+        "Che nessuno scriva più lettere agli amici.",
+        "Che l'inverno duri dodici mesi."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'spera che il nuovo anno porti allegria e che le persone tornino a parlare insieme'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il protagonista quando ha una bella notizia per il suo amico?",
+      "opciones": [
+        "Gliela scrive subito nella lettera per strappargli un sorriso.",
+        "La dimentica prima di prendere la penna.",
+        "Aspetta dieci anni prima di raccontarla."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'gliela scrive subito nella lettera per strappargli un sorriso'."
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa trasforma Lucio Dalla il bilancio di fine anno?",
+      "opciones": [
+        "In una riflessione sull'importanza di restare presenti nel proprio tempo.",
+        "In un elenco tecnico di dati economici.",
+        "In una lamentela priva di qualsiasi affetto."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'trasforma il bilancio di fine anno in una riflessione sull'importanza di restare presenti nel proprio tempo'."
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Come viene descritta l'attesa del futuro nell'ultimo paragrafo?",
+      "opciones": [
+        "Come un atto di lucida resistenza poetica che coniuga epistola privata e cronaca civile.",
+        "Come una rinuncia passiva a comprendere la realtà.",
+        "Come un semplice esercizio di stile senza legame con la società."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'coniuga l'epistola privata e la cronaca civile, elevando l'attesa del futuro a un atto di lucida resistenza poetica'."
+    }
+  ]
+}

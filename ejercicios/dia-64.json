@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 64 - Sabato sera: una cena tra amici a casa",
+  "titulo": "Sfida Quotidiana: Sabato sera: una cena tra amici a casa (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è sabato 23 gennaio. Invece di uscire al ristorante, molti amici preferiscono cucinare insieme a casa, apparecchiare la tavola e ascoltare musica.",
+    "Stasera Federica e Giulio hanno preparato le lasagne al forno e due amici hanno portato un tiramisù fatto in casa per il dolce.",
+    "Chi ospita la cena spera che tutti gli invitati si sentano a proprio agio e che la serata trascorra senza fretta tra chiacchiere e risate.",
+    "Quando qualcuno chiede la ricetta del tiramisù al pasticciere della serata, lui gliela manda volentieri sul gruppo prima ancora di salutarsi.",
+    "In Italia l'ospitalità domestica conserva un valore centrale nelle relazioni sociali, trasformando la preparazione condivisa del pasto in un gesto d'affetto.",
+    "Attorno alla tavola domestica del sabato sera, la convivialità informale ricompone i legami amicali e riafferma il primato del tempo condiviso sulla frenesia settimanale."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa preferiscono fare molti amici il sabato sera invece di andare al ristorante?",
+      "opciones": [
+        "Cucinare insieme a casa, apparecchiare la tavola e ascoltare musica.",
+        "Andare a dormire alle sei del pomeriggio.",
+        "Studiare matematica in biblioteca."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'preferiscono cucinare insieme a casa, apparecchiare la tavola e ascoltare musica.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno portato due amici per il dolce stasera?",
+      "opciones": [
+        "Un tiramisù fatto in casa.",
+        "Una cassetta di patate crude.",
+        "Tre bottiglie di aceto balsamico."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'due amici hanno portato un tiramisù fatto in casa per il dolce.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa spera chi ospita la cena?",
+      "opciones": [
+        "Che tutti gli invitati si sentano a proprio agio e che la serata trascorra senza fretta.",
+        "Che gli ospiti vadano via dopo dieci minuti.",
+        "Che nessuno parli durante tutta la cena."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'spera che tutti gli invitati si sentano a proprio agio e che la serata trascorra senza fretta'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il pasticciere della serata quando qualcuno gli chiede la ricetta del tiramisù?",
+      "opciones": [
+        "Gliela manda volentieri sul gruppo prima ancora di salutarsi.",
+        "Gli dice che è un segreto industriale.",
+        "Cambia telefono per non rispondere."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lui gliela manda volentieri sul gruppo prima ancora di salutarsi.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa si trasforma la preparazione condivisa del pasto nell'ospitalità domestica italiana?",
+      "opciones": [
+        "In un gesto d'affetto che rafforza le relazioni sociali.",
+        "In un obbligo formale regolato dall'etichetta diplomatica.",
+        "In una gara competitiva con premi in denaro."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'trasformando la preparazione condivisa del pasto in un gesto d'affetto.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa riafferma la convivialità informale attorno alla tavola del sabato sera?",
+      "opciones": [
+        "Il primato del tempo condiviso sulla frenesia settimanale.",
+        "La superiorità della ristorazione rapida sulla cucina casalinga.",
+        "L'isolamento individuale tipico dei mesi invernali."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'ricompone i legami amicali e riafferma il primato del tempo condiviso sulla frenesia settimanale.'"
+    }
+  ]
+}

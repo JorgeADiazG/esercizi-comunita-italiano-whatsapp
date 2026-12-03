@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 46 - La vigilia dell'Epifania: si prepara la calza",
+  "titulo": "Sfida Quotidiana: La vigilia dell'Epifania (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è martedì 5 gennaio, la vigilia dell'Epifania. I bambini preparano una calza vuota e la appendono vicino al camino o alla finestra prima di dormire.",
+    "Nel pomeriggio i genitori sono andati al supermercato e hanno comprato cioccolatini, caramelle e un po' di carbone dolce per riempire le calze.",
+    "I bambini sperano che la Befana arrivi durante la notte sulla sua scopa volante e che non lasci soltanto carbone nero.",
+    "Quando i nonni comprano i dolci preferiti dei nipoti, li nascondono in cucina e poi ce li consegnano la sera tardi per preparare la sorpresa.",
+    "La vigilia dell'Epifania conserva un'atmosfera raccolta e domestica, alimentata dall'attesa silenziosa dei più piccoli prima dell'ultima festa natalizia.",
+    "Nel folclore italiano, la notte tra il cinque e il sei gennaio incarna il rito di chiusura del ciclo invernale delle feste, affidato a una figura arcaica e benevola."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Dove appendono la calza vuota i bambini la sera del 5 gennaio?",
+      "opciones": [
+        "Vicino al camino o alla finestra.",
+        "Sulla porta della scuola.",
+        "Dentro il frigorifero in cucina."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'la appendono vicino al camino o alla finestra prima di dormire.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno comprato i genitori al supermercato nel pomeriggio?",
+      "opciones": [
+        "Quaderni e penne per l'università.",
+        "Cioccolatini, caramelle e un po' di carbone dolce.",
+        "Frutta fresca e verdura per l'insalata."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'hanno comprato cioccolatini, caramelle e un po' di carbone dolce per riempire le calze.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sperano i bambini per la notte del 5 gennaio?",
+      "opciones": [
+        "Che la Befana arrivi sulla sua scopa volante e non lasci soltanto carbone.",
+        "Che nevicchi fino a luglio.",
+        "Che la scuola riapra alle cinque del mattino."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'sperano che la Befana arrivi durante la notte sulla sua scopa volante e che non lasci soltanto carbone nero.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fanno i nonni con i dolci preferiti dei nipoti?",
+      "opciones": [
+        "Li nascondono in cucina e poi ce li consegnano la sera tardi.",
+        "Li mangiano tutti prima di cena.",
+        "Li spediscono per posta all'estero."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'li nascondono in cucina e poi ce li consegnano la sera tardi per preparare la sorpresa.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Da che cosa è alimentata l'atmosfera della vigilia dell'Epifania?",
+      "opciones": [
+        "Dall'attesa silenziosa dei più piccoli prima dell'ultima festa natalizia.",
+        "Dal rumore dei fuochi d'artificio in spiaggia.",
+        "Dalle sfilate di carnevale nelle piazze principali."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'alimentata dall'attesa silenziosa dei più piccoli prima dell'ultima festa natalizia.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa incarna la notte tra il cinque e il sei gennaio nel folclore italiano?",
+      "opciones": [
+        "Il rito di chiusura del ciclo invernale delle feste, affidato a una figura arcaica e benevola.",
+        "L'inizio ufficiale della stagione agricola estiva.",
+        "Una commemorazione storica legata al Risorgimento."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'incarna il rito di chiusura del ciclo invernale delle feste, affidato a una figura arcaica e benevola.'"
+    }
+  ]
+}

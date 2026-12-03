@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 68 - Il 27 gennaio: il Giorno della Memoria in Italia",
+  "titulo": "Sfida Quotidiana: Il 27 gennaio: il Giorno della Memoria (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è mercoledì 27 gennaio, il Giorno della Memoria. In tutta Italia le scuole, i teatri e i comuni organizzano letture, incontri e momenti di riflessione.",
+    "Ieri sera la televisione pubblica ha trasmesso un documentario storico con le testimonianze di alcuni sopravvissuti italiani.",
+    "La società civile ritiene fondamentale che le nuove generazioni conoscano i fatti del Novecento affinché l'indifferenza non prevalga mai.",
+    "Quando un giovane studente chiede un libro per approfondire quelle testimonianze storiche, l'insegnante glielo consiglia con cura per aiutarlo a riflettere.",
+    "Istituita in Italia nel 2000, questa ricorrenza civile invita a trasformare la conoscenza del passato in vigilanza etica contro ogni forma di discriminazione.",
+    "La commemorazione del ventisette gennaio assume così il valore di un imperativo morale permanente, in cui la memoria storica fonda la coscienza democratica."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa organizzano scuole, teatri e comuni in Italia il 27 gennaio?",
+      "opciones": [
+        "Letture, incontri e momenti di riflessione.",
+        "Gare di nuoto e fuochi d'artificio.",
+        "Mercati di fiori primaverili."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'organizzano letture, incontri e momenti di riflessione.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha trasmesso ieri sera la televisione pubblica?",
+      "opciones": [
+        "Un documentario storico con le testimonianze di alcuni sopravvissuti italiani.",
+        "Una partita amichevole di pallavolo.",
+        "Un programma di ricette estive."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha trasmesso un documentario storico con le testimonianze di alcuni sopravvissuti italiani.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Perché la società civile ritiene fondamentale che le nuove generazioni conoscano i fatti del Novecento?",
+      "opciones": [
+        "Affinché l'indifferenza non prevalga mai.",
+        "Per vincere un concorso televisivo.",
+        "Per imparare a memoria i nomi di tutti i fiumi europei."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'affinché l'indifferenza non prevalga mai.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa l'insegnante quando uno studente gli chiede un libro per approfondire le testimonianze?",
+      "opciones": [
+        "Glielo consiglia con cura per aiutarlo a riflettere.",
+        "Gli dice che i libri di storia non servono più.",
+        "Gli risponde che non esistono biblioteche in città."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'l'insegnante glielo consiglia con cura per aiutarlo a riflettere.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa invita a trasformare la conoscenza del passato questa ricorrenza civile?",
+      "opciones": [
+        "In vigilanza etica contro ogni forma di discriminazione.",
+        "In una semplice formalità del calendario scolastico.",
+        "In un evento turistico riservato ai musei nazionali."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'invita a trasformare la conoscenza del passato in vigilanza etica contro ogni forma di discriminazione.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quale valore assume la commemorazione del ventisette gennaio nell'ultimo paragrafo?",
+      "opciones": [
+        "Il valore di un imperativo morale permanente in cui la memoria storica fonda la coscienza democratica.",
+        "Il valore di una celebrazione regionale priva di portata civile.",
+        "Il valore di una cerimonia dedicata esclusivamente agli storici di professione."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'assume così il valore di un imperativo morale permanente, in cui la memoria storica fonda la coscienza democratica.'"
+    }
+  ]
+}

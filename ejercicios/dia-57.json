@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 57 - I falò di Sant'Antonio Abate nella tradizione contadina",
+  "titulo": "Sfida Quotidiana: I falò di Sant'Antonio Abate (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è sabato 16 gennaio. In molti paesi italiani gli abitanti preparano grandi cataste di legna in piazza per i falò tradizionali di Sant'Antonio Abate.",
+    "Nei giorni scorsi i volontari del paese hanno raccolto rami secchi nei campi e hanno organizzato la festa con musica e castagne arrostite.",
+    "La tradizione popolare vuole che la direzione del fumo del falò indichi se la prossima stagione agricola sarà favorevole oppure difficile.",
+    "Quando i bambini chiedono ai nonni perché si accenda questo grande fuoco in pieno inverno, loro glielo raccontano volentieri intorno alle braci.",
+    "Il rito del falò invernale unisce la comunità attorno al calore del fuoco, esorcizzando il gelo e celebrando la solidarietà tra vicini.",
+    "Sul piano antropologico, le pire votive di metà gennaio perpetuano antichi rituali solstiziali di purificazione e propiziazione della rinascita agraria."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa preparano gli abitanti in piazza il 16 gennaio?",
+      "opciones": [
+        "Grandi cataste di legna per i falò tradizionali.",
+        "Piscine gonfiabili per l'estate.",
+        "Bancarelle di gelati alla fragola."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'preparano grandi cataste di legna in piazza per i falò tradizionali di Sant'Antonio Abate.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno fatto i volontari del paese nei giorni scorsi?",
+      "opciones": [
+        "Hanno raccolto rami secchi nei campi e organizzato la festa.",
+        "Hanno chiuso tutte le strade del paese per un anno.",
+        "Sono partiti in crociera nel Mediterraneo."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno raccolto rami secchi nei campi e hanno organizzato la festa con musica e castagne arrostite.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa indica la direzione del fumo del falò secondo la tradizione popolare?",
+      "opciones": [
+        "Se la prossima stagione agricola sarà favorevole oppure difficile.",
+        "L'orario esatto di partenza dei treni regionali.",
+        "Il prezzo dei biglietti del cinema in città."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'vuole che la direzione del fumo del falò indichi se la prossima stagione agricola sarà favorevole oppure difficile.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fanno i nonni quando i bambini chiedono perché si accenda il falò?",
+      "opciones": [
+        "Glielo raccontano volentieri intorno alle braci.",
+        "Dicono che nessuno conosce il motivo.",
+        "Mandano tutti a casa prima del tramonto."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'loro glielo raccontano volentieri intorno alle braci.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Quale effetto sociale ha il rito del falò invernale sulla comunità?",
+      "opciones": [
+        "Unisce la comunità attorno al calore del fuoco, celebrando la solidarietà tra vicini.",
+        "Divide gli abitanti in gruppi rivali senza dialogo.",
+        "Sostituisce completamente ogni festa primaverile."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'unisce la comunità attorno al calore del fuoco, esorcizzando il gelo e celebrando la solidarietà tra vicini.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa perpetuano le pire votive di metà gennaio sul piano antropologico?",
+      "opciones": [
+        "Antichi rituali solstiziali di purificazione e propiziazione della rinascita agraria.",
+        "Cerimonie militari risalenti all'Ottocento.",
+        "Pratiche commerciali legate ai porti marittimi."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'perpetuano antichi rituali solstiziali di purificazione e propiziazione della rinascita agraria.'"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 49 - Il rito del caffè al bar in una mattina fredda",
+  "titulo": "Sfida Quotidiana: Il rito del caffè al bar (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è venerdì 8 gennaio. Fuori fa freddo, ma al bar sotto casa il barista prepara espressi caldi e serve cornetti appena sfornati.",
+    "Stamattina Marco è entrato nel bar alle sette e mezza, ha salutato tutti e ha bevuto un cappuccino al banco prima di prendere l'autobus.",
+    "Anche se alcuni clienti vanno sempre di fretta, il barista preferisce che ogni persona si senta accolta con una parola gentile.",
+    "Quando una cliente abituale entra senza chiedere nulla, il barista sa già cosa vuole e glielo prepara prima ancora che arrivi alla cassa.",
+    "Il bar di quartiere funziona in Italia come una piccola piazza coperta, dove le conversazioni brevi rafforzano il senso di appartenenza.",
+    "Nella micro-sociologia della quotidianità italiana, il bancone del bar rappresenta uno spazio democratico di prossimità in cui si stemperano le distanze sociali."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa prepara il barista al bar in questa mattina fredda?",
+      "opciones": [
+        "Espressi caldi e cornetti appena sfornati.",
+        "Gelati alla frutta e granite al limone.",
+        "Pizze al taglio e panini freddi."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'il barista prepara espressi caldi e serve cornetti appena sfornati.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha fatto Marco stamattina al bar alle sette e mezza?",
+      "opciones": [
+        "Ha letto il giornale per tre ore seduto fuori.",
+        "Ha salutato tutti e ha bevuto un cappuccino al banco.",
+        "Ha comprato un biglietto del cinema."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'ha salutato tutti e ha bevuto un cappuccino al banco prima di prendere l'autobus.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa preferisce il barista anche quando i clienti vanno di fretta?",
+      "opciones": [
+        "Che ogni persona si senta accolta con una parola gentile.",
+        "Che nessuno parli fino a mezzogiorno.",
+        "Che i clienti preparino il caffè da soli."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'il barista preferisce che ogni persona si senta accolta con una parola gentile.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa succede quando entra una cliente abituale?",
+      "opciones": [
+        "Il barista sa già cosa vuole e glielo prepara prima che arrivi alla cassa.",
+        "Deve aspettare in fila per mezz'ora.",
+        "Il barista le chiede sempre il documento d'identità."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'il barista sa già cosa vuole e glielo prepara prima ancora che arrivi alla cassa.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Come funziona il bar di quartiere in Italia?",
+      "opciones": [
+        "Come una piccola piazza coperta che rafforza il senso di appartenenza.",
+        "Come un ufficio silenzioso dove è vietato parlare.",
+        "Come un luogo riservato solo ai turisti stranieri."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'funziona in Italia come una piccola piazza coperta, dove le conversazioni brevi rafforzano il senso di appartenenza.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa rappresenta il bancone del bar nella micro-sociologia italiana?",
+      "opciones": [
+        "Uno spazio democratico di prossimità in cui si stemperano le distanze sociali.",
+        "Un simbolo di isolamento individuale nelle grandi metropoli.",
+        "Una barriera formale tra i lavoratori e i residenti."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'rappresenta uno spazio democratico di prossimità in cui si stemperano le distanze sociali.'"
+    }
+  ]
+}

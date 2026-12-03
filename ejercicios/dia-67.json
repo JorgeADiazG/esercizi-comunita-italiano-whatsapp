@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 67 - Le Pietre d'Inciampo: memoria sui marciapiedi",
+  "titulo": "Sfida Quotidiana: Le Pietre d'Inciampo nelle città (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è martedì 26 gennaio. Camminando per le strade di Roma, Milano o Torino, i passanti vedono piccole targhe d'ottone dorato sul marciapiede davanti ad alcune case.",
+    "Negli ultimi anni molte scuole e associazioni hanno partecipato alla posa di queste targhe, chiamate 'Pietre d'Inciampo', per ricordare le vittime delle deportazioni.",
+    "Chi promuove queste iniziative desidera che chi cammina per strada si fermi un attimo, legga i nomi incisi e non dimentichi la storia.",
+    "Quando un passante curioso chiede a un insegnante il significato di quella piccola pietra dorata, lui glielo spiega con rispetto indicando la data incisa sul metallo.",
+    "Le Pietre d'Inciampo trasformano lo spazio urbano quotidiano in un monumento diffuso, affidando la memoria storica allo sguardo di chi attraversa la città.",
+    "Ideato dall'artista Gunter Demnig, questo progetto europeo sovverte la monumentalità tradizionale, inscrivendo il ricordo civile direttamente nella trama calpestabile della vita ordinaria."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa vedono i passanti sul marciapiede davanti ad alcune case di Roma, Milano o Torino?",
+      "opciones": [
+        "Piccole targhe d'ottone dorato.",
+        "Cartelli pubblicitari luminosi.",
+        "Fiori di plastica colorati."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'vedono piccole targhe d'ottone dorato sul marciapiede davanti ad alcune case.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché scuole e associazioni hanno partecipato alla posa delle 'Pietre d'Inciampo'?",
+      "opciones": [
+        "Per ricordare le vittime delle deportazioni.",
+        "Per indicare le fermate degli autobus turistici.",
+        "Per decorare le vetrine durante i saldi."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'per ricordare le vittime delle deportazioni.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa desidera chi promuove queste iniziative?",
+      "opciones": [
+        "Che chi cammina per strada si fermi un attimo, legga i nomi e non dimentichi la storia.",
+        "Che nessuno guardi mai verso il marciapiede.",
+        "Che le targhe vengano chiuse in un magazzino."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'desidera che chi cammina per strada si fermi un attimo, legga i nomi incisi e non dimentichi la storia.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa l'insegnante quando un passante gli chiede il significato della pietra dorata?",
+      "opciones": [
+        "Glielo spiega con rispetto indicando la data incisa sul metallo.",
+        "Gli dice che è un semplice errore del muratore.",
+        "Cambia marciapiede senza rispondere."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lui glielo spiega con rispetto indicando la data incisa sul metallo.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa trasformano lo spazio urbano le Pietre d'Inciampo?",
+      "opciones": [
+        "In un monumento diffuso affidato allo sguardo di chi attraversa la città.",
+        "In un'area chiusa al traffico pedonale.",
+        "In un mercato antiquario all'aperto."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'trasformano lo spazio urbano quotidiano in un monumento diffuso, affidando la memoria storica allo sguardo di chi attraversa la città.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che modo il progetto europeo sovverte la monumentalità tradizionale?",
+      "opciones": [
+        "Inscrivendo il ricordo civile direttamente nella trama calpestabile della vita ordinaria.",
+        "Costruendo enormi statue equestri al centro di ogni piazza.",
+        "Sostituendo i libri di storia con incisioni su legno."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'inscrivendo il ricordo civile direttamente nella trama calpestabile della vita ordinaria.'"
+    }
+  ]
+}

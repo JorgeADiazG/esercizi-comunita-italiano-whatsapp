@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 63 - Pomeriggio tra arte e storia al museo",
+  "titulo": "Sfida Quotidiana: Pomeriggio tra arte e storia al museo (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è venerdì 22 gennaio. Quando fuori piove o fa freddo, molti visitatori entrano nei musei civici, osservano i dipinti e ascoltano l'audioguida.",
+    "Domenica scorsa Marco e sua sorella hanno visitato la Pinacoteca di Brera a Milano e hanno ammirato capolavori del Rinascimento italiano.",
+    "I curatori raccomandano che i visitatori prenotino il biglietto online per evitare lunghe code all'ingresso durante il fine settimana.",
+    "Se un visitatore chiede alla guida un dettaglio su un affresco poco conosciuto, lei glielo spiega con passione collegandolo alla storia della città.",
+    "I musei civici italiani custodiscono un patrimonio diffuso che rende l'arte parte integrante del paesaggio quotidiano e dell'identità locale.",
+    "Lungi dall'essere semplici depositi di opere del passato, le istituzioni museali contemporanee operano come laboratori attivi di interpretazione critica e cittadinanza culturale."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molti visitatori nei musei civici quando fuori fa freddo?",
+      "opciones": [
+        "Osservano i dipinti e ascoltano l'audioguida.",
+        "Cucinanano la pasta nelle sale espositive.",
+        "Corrono in bicicletta tra le statue."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'osservano i dipinti e ascoltano l'audioguida.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno ammirato Marco e sua sorella domenica scorsa a Milano?",
+      "opciones": [
+        "Capolavori del Rinascimento italiano alla Pinacoteca di Brera.",
+        "Una gara automobilistica sotto la pioggia.",
+        "Un concerto rock allo stadio."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno visitato la Pinacoteca di Brera a Milano e hanno ammirato capolavori del Rinascimento italiano.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa raccomandano i curatori per evitare lunghe code nel fine settimana?",
+      "opciones": [
+        "Che i visitatori prenotino il biglietto online.",
+        "Che nessuno entri nel museo prima di mezzanotte.",
+        "Che i visitatori portino una sedia pieghevole."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'raccomandano che i visitatori prenotino il biglietto online per evitare lunghe code'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa la guida se un visitatore le chiede un dettaglio su un affresco poco conosciuto?",
+      "opciones": [
+        "Glielo spiega con passione collegandolo alla storia della città.",
+        "Gli dice che l'affresco non fa parte del museo.",
+        "Lo invita a tornare l'anno prossimo."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lei glielo spiega con passione collegandolo alla storia della città.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa rende l'arte parte integrante del paesaggio quotidiano in Italia?",
+      "opciones": [
+        "Il patrimonio diffuso custodito dai musei civici.",
+        "L'obbligo di dipingere tutte le case dello stesso colore.",
+        "La chiusura di tutte le biblioteche pubbliche."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'custodiscono un patrimonio diffuso che rende l'arte parte integrante del paesaggio quotidiano e dell'identità locale.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Come operano le istituzioni museali contemporanee secondo l'ultimo paragrafo?",
+      "opciones": [
+        "Come laboratori attivi di interpretazione critica e cittadinanza culturale.",
+        "Come semplici depositi chiusi riservati ai collezionisti privati.",
+        "Come centri commerciali dedicati all'antiquariato."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'operano come laboratori attivi di interpretazione critica e cittadinanza culturale.'"
+    }
+  ]
+}

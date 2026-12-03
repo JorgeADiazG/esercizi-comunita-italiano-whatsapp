@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 53 - La cucina d'inverno: zuppe e minestroni",
+  "titulo": "Sfida Quotidiana: La cucina d'inverno: zuppe e minestroni (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è martedì 12 gennaio. Quando la sera fa molto freddo, molte famiglie italiane cucinano una zuppa calda di legumi o un minestrone di verdure.",
+    "Ieri sera Lorenzo ha preparato una ribollita toscana con cavolo nero, fagioli e pane raffermo, e tutti hanno chiesto il bis.",
+    "La nonna ripete sempre che una buona zuppa cuocia a fuoco lento, così i sapori si mescolano con calma e il piatto diventa più digeribile.",
+    "Se un ospite chiede la ricetta tradizionale del minestrone di casa, la nonna gliela spiega volentieri passo dopo passo davanti a una tazza di tè.",
+    "La gastronomia invernale italiana valorizza ingredienti semplici e contadini, trasformando avanzi e legumi in piatti nutrienti e ricchi di memoria.",
+    "Nella tradizione culinaria regionale, le minestre della cucina povera testimoniano un'etica domestica del recupero capace di coniugare sobrietà e sapienza tecnica."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa cucinano molte famiglie italiane nelle sere molto fredde?",
+      "opciones": [
+        "Una zuppa calda di legumi o un minestrone di verdure.",
+        "Un'insalata fredda di riso e tonno.",
+        "Una macedonia di frutta tropicale."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'cucinano una zuppa calda di legumi o un minestrone di verdure.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha preparato Lorenzo ieri sera?",
+      "opciones": [
+        "Una ribollita toscana con cavolo nero, fagioli e pane raffermo.",
+        "Una torta alla panna e fragole.",
+        "Un piatto di spaghetti alle vongole."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha preparato una ribollita toscana con cavolo nero, fagioli e pane raffermo'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Come deve cuocere una buona zuppa secondo la nonna?",
+      "opciones": [
+        "Che cuocia a fuoco lento.",
+        "Che bolla per due minuti a fiamma altissima.",
+        "Che venga servita completamente cruda."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'ripete sempre che una buona zuppa cuocia a fuoco lento'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa la nonna se un ospite le chiede la ricetta del minestrone?",
+      "opciones": [
+        "Gliela spiega volentieri passo dopo passo.",
+        "Gli dice che è un segreto proibito.",
+        "Cambia subito argomento."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'la nonna gliela spiega volentieri passo dopo passo'."
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa valorizza la gastronomia invernale italiana?",
+      "opciones": [
+        "Ingredienti semplici e contadini trasformati in piatti nutrienti e ricchi di memoria.",
+        "Preparazioni industriali ad alto costo.",
+        "Esclusivamente carni esotiche importate."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'valorizza ingredienti semplici e contadini, trasformando avanzi e legumi in piatti nutrienti e ricchi di memoria.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa testimoniano le minestre della cucina povera nella tradizione regionale?",
+      "opciones": [
+        "Un'etica domestica del recupero capace di coniugare sobrietà e sapienza tecnica.",
+        "La mancanza assoluta di prodotti agricoli nelle campagne.",
+        "Una moda gastronomica nata nei ristoranti stellati."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'testimoniano un'etica domestica del recupero capace di coniugare sobrietà e sapienza tecnica.'"
+    }
+  ]
+}

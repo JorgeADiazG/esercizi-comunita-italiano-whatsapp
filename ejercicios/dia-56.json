@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 56 - Il venerdì sera al cinema d'essai",
+  "titulo": "Sfida Quotidiana: Il venerdì sera al cinema d'essai (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è venerdì 15 gennaio. La sera molti amici escono insieme, comprano i biglietti al botteghino e guardano un film italiano al cinema.",
+    "La settimana scorsa Giulia e Matteo hanno visto una commedia brillante a Roma e dopo lo spettacolo hanno discusso del finale in pizzeria.",
+    "Prima che inizi la proiezione, il pubblico spera che il film emozioni e che la sala resti attenta fino ai titoli di coda.",
+    "Se un amico non ha ancora visto il film vincitore del festival, chi lo ha già guardato glielo consiglia con entusiasmo senza svelargli il finale.",
+    "In Italia il cinema d'essai conserva un pubblico fedele, curioso di esplorare storie intimiste e sguardi autoriali sul presente.",
+    "Lontano dalla logica del consumo rapido, la sala cinematografica continua a offrire un'esperienza collettiva di ascolto e immedesimazione critica."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molti amici il venerdì sera?",
+      "opciones": [
+        "Escono insieme, comprano i biglietti e guardano un film al cinema.",
+        "Vanno a nuotare nel fiume di notte.",
+        "Fanno la spesa al mercato all'alba."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'escono insieme, comprano i biglietti al botteghino e guardano un film italiano al cinema.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno fatto Giulia e Matteo dopo lo spettacolo la settimana scorsa?",
+      "opciones": [
+        "Hanno discusso del finale in pizzeria.",
+        "Hanno preso un treno per Milano.",
+        "Sono andati subito a dormire senza parlare."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'dopo lo spettacolo hanno discusso del finale in pizzeria.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa spera il pubblico prima che inizi la proiezione?",
+      "opciones": [
+        "Che il film emozioni e che la sala resti attenta fino ai titoli di coda.",
+        "Che si accendano le luci a metà film.",
+        "Che la proiezione duri soltanto cinque minuti."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'spera che il film emozioni e che la sala resti attenta fino ai titoli di coda.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Come consiglia il film un amico che lo ha già visto?",
+      "opciones": [
+        "Glielo consiglia con entusiasmo senza svelargli il finale.",
+        "Gli racconta subito come finisce la storia.",
+        "Gli dice di non andare mai al cinema."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'glielo consiglia con entusiasmo senza svelargli il finale.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa cerca il pubblico fedele del cinema d'essai in Italia?",
+      "opciones": [
+        "Storie intimiste e sguardi autoriali sul presente.",
+        "Esclusivamente film d'azione privi di dialoghi.",
+        "Documentari tecnici sulla manutenzione stradale."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'curioso di esplorare storie intimiste e sguardi autoriali sul presente.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quale esperienza continua a offrire la sala cinematografica?",
+      "opciones": [
+        "Un'esperienza collettiva di ascolto e immedesimazione critica.",
+        "Un intrattenimento solitario privo di dialogo culturale.",
+        "Una semplice vetrina pubblicitaria senza valore artistico."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'continua a offrire un'esperienza collettiva di ascolto e immedesimazione critica.'"
+    }
+  ]
+}

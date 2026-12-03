@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 54 - Viaggiare in treno nei mesi invernali",
+  "titulo": "Sfida Quotidiana: Viaggiare in treno nei mesi invernali (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è mercoledì 13 gennaio. Migliaia di pendolari e studenti prendono il treno ogni mattina, leggono un libro o guardano il paesaggio dal finestrino.",
+    "Stamattina Davide ha preso il treno regionale per Bologna alle sette, ma a causa della nebbia il convoglio è arrivato con dieci minuti di ritardo.",
+    "Quando c'è nebbia nella pianura Padana, i viaggiatori sperano che le coincidenze non partano prima dell'arrivo del loro treno.",
+    "Se un passeggero chiede al controllore un'informazione sul binario della coincidenza, lui gliela dà subito consultando il palmare.",
+    "La rete ferroviaria italiana costituisce l'asse portante della mobilità quotidiana, collegando piccoli centri di provincia e grandi aree metropolitane.",
+    "Attraverso la finestra del vagone invernale, il paesaggio padano avvolto nella foschia restituisce una geografia intima fatta di silenzi, argini e campanili."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno migliaia di pendolari e studenti sul treno ogni mattina?",
+      "opciones": [
+        "Leggono un libro o guardano il paesaggio dal finestrino.",
+        "Cucinanano la pasta nel corridoio.",
+        "Giocano a calcio tra i sedili."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'leggono un libro o guardano il paesaggio dal finestrino.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché il treno di Davide è arrivato con dieci minuti di ritardo?",
+      "opciones": [
+        "A causa della nebbia.",
+        "Perché aveva sbagliato stazione di partenza.",
+        "Perché era un giorno festivo nazionale."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'a causa della nebbia il convoglio è arrivato con dieci minuti di ritardo.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sperano i viaggiatori quando c'è nebbia nella pianura Padana?",
+      "opciones": [
+        "Che le coincidenze non partano prima dell'arrivo del loro treno.",
+        "Che il treno torni indietro alla stazione iniziale.",
+        "Che tutti i finestrini restino aperti."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'sperano che le coincidenze non partano prima dell'arrivo del loro treno.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il controllore se un passeggero gli chiede un'informazione sul binario?",
+      "opciones": [
+        "Gliela dà subito consultando il palmare.",
+        "Gli dice di scendere alla fermata successiva.",
+        "Gli risponde che non lavora su quel treno."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lui gliela dà subito consultando il palmare.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Qual è il ruolo della rete ferroviaria italiana nella mobilità quotidiana?",
+      "opciones": [
+        "Costituisce l'asse portante che collega piccoli centri di provincia e grandi aree metropolitane.",
+        "Serve esclusivamente al trasporto di merci pesanti.",
+        "Collega soltanto le località turistiche della costa."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'costituisce l'asse portante della mobilità quotidiana, collegando piccoli centri di provincia e grandi aree metropolitane.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che immagine restituisce il paesaggio padano avvolto nella foschia?",
+      "opciones": [
+        "Una geografia intima fatta di silenzi, argini e campanili.",
+        "Un panorama tropicale luminoso e privo di nubi.",
+        "Una metropoli industriale senza spazi rurali."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'restituisce una geografia intima fatta di silenzi, argini e campanili.'"
+    }
+  ]
+}

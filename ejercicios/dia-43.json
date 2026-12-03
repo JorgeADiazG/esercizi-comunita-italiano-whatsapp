@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 43 - I buoni propositi di gennaio",
+  "titulo": "Sfida Quotidiana: I buoni propositi di gennaio (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è sabato 2 gennaio. Molte persone scrivono una lista di buoni propositi: leggono di più, camminano al parco e bevono più acqua ogni giorno.",
+    "L'anno scorso Giulia ha comprato un'agenda nuova a gennaio, ma dopo poche settimane ha dimenticato di usarla per gli impegni quotidiani.",
+    "Quest'anno i suoi amici le consigliano che scelga obiettivi semplici e realistici, così da non perdere la motivazione già a febbraio.",
+    "Quando Giulia trova un libro interessante per migliorare l'italiano, lo compra subito e poi ce lo presta volentieri per praticare insieme.",
+    "Formulare buoni propositi all'inizio dell'anno risponde al bisogno di dare una direzione chiara al proprio tempo, trasformando l'intenzione in abitudine concreta.",
+    "Più che una promessa solenne destinata a svanire, il proposito efficace si configura come una micro-disciplina quotidiana capace di riorientare le scelte nel lungo periodo."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molte persone il 2 gennaio?",
+      "opciones": [
+        "Scrivono una lista di buoni propositi.",
+        "Preparano le valigie per agosto.",
+        "Decorano l'albero di Natale per la prima volta."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'Molte persone scrivono una lista di buoni propositi'."
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa è successo con l'agenda che Giulia ha comprato l'anno scorso?",
+      "opciones": [
+        "L'ha usata ogni giorno fino a dicembre.",
+        "Dopo poche settimane ha dimenticato di usarla.",
+        "L'ha regalata subito a suo fratello."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'dopo poche settimane ha dimenticato di usarla per gli impegni quotidiani'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa le consigliano i suoi amici quest'anno?",
+      "opciones": [
+        "Che scelga obiettivi semplici e realistici.",
+        "Che non scriva mai più nessun progetto.",
+        "Che cambi città ogni settimana."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'i suoi amici le consigliano che scelga obiettivi semplici e realistici'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa Giulia quando trova un libro interessante per praticare l'italiano?",
+      "opciones": [
+        "Lo compra subito e poi ce lo presta volentieri.",
+        "Lo lascia in libreria senza aprirlo.",
+        "Lo nasconde perché nessuno lo legga."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lo compra subito e poi ce lo presta volentieri per praticare insieme'."
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. A quale bisogno risponde formulare buoni propositi all'inizio dell'anno?",
+      "opciones": [
+        "Al bisogno di dare una direzione chiara al proprio tempo.",
+        "Al desiderio di evitare qualsiasi responsabilità.",
+        "Alla necessità di cancellare i ricordi dell'anno precedente."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'risponde al bisogno di dare una direzione chiara al proprio tempo'."
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Come viene definito un proposito davvero efficace nell'ultimo paragrafo?",
+      "opciones": [
+        "Come una micro-disciplina quotidiana capace di riorientare le scelte nel lungo periodo.",
+        "Come una promessa solenne destinata a svanire in pochi giorni.",
+        "Come un obbligo imposto dall'esterno senza convinzione."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'si configura come una micro-disciplina quotidiana capace di riorientare le scelte nel lungo periodo'."
+    }
+  ]
+}

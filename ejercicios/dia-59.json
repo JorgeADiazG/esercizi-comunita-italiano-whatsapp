@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 59 - La settimana bianca sulle Dolomiti",
+  "titulo": "Sfida Quotidiana: La settimana bianca sulle Dolomiti (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è lunedì 18 gennaio. Molte famiglie e gruppi di amici partono per la montagna, affittano gli sci e camminano sulla neve fresca.",
+    "Nel fine settimana appena trascorso, Sofia e i suoi fratelli sono arrivati in Trentino e hanno provato per la prima volta lo sci di fondo.",
+    "Prima di salire sulle piste, i maestri di sci raccomandano che i principianti scelgano percorsi facili e controllino sempre il meteo.",
+    "Se un ospite dell'albergo dimentica i guanti termici in stanza, la reception glieli fa portare subito da un addetto prima della partenza della navetta.",
+    "In Italia la 'settimana bianca' rappresenta una tradizione consolidata del turismo invernale, capace di unire sport, paesaggio alpino e ospitalità familiare.",
+    "Nelle vallate dolomitiche, l'economia turistica invernale si fonda su un delicato equilibrio tra valorizzazione ricettiva e tutela ambientale dei comprensori montani."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molte famiglie e gruppi di amici in montagna a gennaio?",
+      "opciones": [
+        "Affittano gli sci e camminano sulla neve fresca.",
+        "Nuotano nel mare aperto senza giacca.",
+        "Raccogliono olive sugli alberi."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'partono per la montagna, affittano gli sci e camminano sulla neve fresca.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno fatto Sofia e i suoi fratelli nel fine settimana in Trentino?",
+      "opciones": [
+        "Hanno provato per la prima volta lo sci di fondo.",
+        "Hanno visitato soltanto i musei d'arte moderna.",
+        "Sono rimasti chiusi in camera per tre giorni."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno provato per la prima volta lo sci di fondo.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa raccomandano i maestri di sci ai principianti prima di salire sulle piste?",
+      "opciones": [
+        "Che scelgano percorsi facili e controllino sempre il meteo.",
+        "Che scendano subito dalle piste più ripide e ghiacciate.",
+        "Che non indossino mai il casco protettivo."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'raccomandano che i principianti scelgano percorsi facili e controllino sempre il meteo.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa succede se un ospite dell'albergo dimentica i guanti termici in stanza?",
+      "opciones": [
+        "La reception glieli fa portare subito da un addetto prima della navetta.",
+        "Deve comprare una valigia nuova in città.",
+        "Non può più uscire dall'albergo fino a primavera."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'la reception glieli fa portare subito da un addetto prima della partenza della navetta.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa unisce la tradizione italiana della 'settimana bianca'?",
+      "opciones": [
+        "Sport, paesaggio alpino e ospitalità familiare.",
+        "Navigazione fluviale, deserto e pesca d'altura.",
+        "Fiere industriali e congressi bancari."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'capace di unire sport, paesaggio alpino e ospitalità familiare.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Su quale equilibrio si fonda l'economia turistica nelle vallate dolomitiche?",
+      "opciones": [
+        "Tra valorizzazione ricettiva e tutela ambientale dei comprensori montani.",
+        "Tra espansione urbana illimitata e sfruttamento minerario.",
+        "Tra agricoltura tropicale e trasporto marittimo."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'si fonda su un delicato equilibrio tra valorizzazione ricettiva e tutela ambientale dei comprensori montani.'"
+    }
+  ]
+}

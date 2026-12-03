@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 61 - La cura per l'ambiente nella vita quotidiana",
+  "titulo": "Sfida Quotidiana: La cura per l'ambiente nella vita quotidiana (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è mercoledì 20 gennaio. In quasi tutti i comuni italiani i cittadini separano carta, vetro, plastica e umido nei diversi contenitori di casa.",
+    "La settimana scorsa il condominio di Paolo ha ricevuto il nuovo calendario annuale per il ritiro porta a porta dei rifiuti domestici.",
+    "L'amministratore ricorda che ogni inquilino rispetti gli orari di esposizione dei sacchetti per mantenere pulito il cortile comune.",
+    "Quando un nuovo vicino non conosce il giorno esatto della raccolta del vetro, Paolo glielo indica subito consultando la tabella appesa nell'androne.",
+    "La raccolta differenziata rappresenta oggi una pratica civica consolidata, che richiede attenzione quotidiana e collaborazione tra famiglie e amministrazioni.",
+    "Nel quadro della transizione ecologica urbana, la gestione responsabile dei rifiuti domestici traduce la sostenibilità ambientale in una responsabilità condivisa."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa separano i cittadini nei diversi contenitori di casa?",
+      "opciones": [
+        "Carta, vetro, plastica e umido.",
+        "Libri, scarpe, cappelli e biciclette.",
+        "Fiori, quadri, sedie e tappeti."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'separano carta, vetro, plastica e umido nei diversi contenitori di casa.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha ricevuto la settimana scorsa il condominio di Paolo?",
+      "opciones": [
+        "Il nuovo calendario annuale per il ritiro porta a porta.",
+        "Un premio letterario nazionale.",
+        "Dieci biglietti gratuiti per l'opera."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha ricevuto il nuovo calendario annuale per il ritiro porta a porta dei rifiuti domestici.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa ricorda l'amministratore agli inquilini del palazzo?",
+      "opciones": [
+        "Che ogni inquilino rispetti gli orari di esposizione dei sacchetti.",
+        "Che nessuno usi mai i contenitori del cortile.",
+        "Che tutti lascino i sacchetti sulle scale interne."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'ricorda che ogni inquilino rispetti gli orari di esposizione dei sacchetti per mantenere pulito il cortile comune.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa Paolo quando un nuovo vicino non conosce il giorno della raccolta del vetro?",
+      "opciones": [
+        "Glielo indica subito consultando la tabella appesa nell'androne.",
+        "Gli dice di chiedere al sindaco della città.",
+        "Gli risponde che il vetro non si raccoglie mai."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'Paolo glielo indica subito consultando la tabella appesa nell'androne.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa richiede la raccolta differenziata come pratica civica?",
+      "opciones": [
+        "Attenzione quotidiana e collaborazione tra famiglie e amministrazioni.",
+        "L'intervento esclusivo di aziende straniere.",
+        "Un cambiamento completo delle abitudini alimentari."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'richiede attenzione quotidiana e collaborazione tra famiglie e amministrazioni.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che cosa si traduce la sostenibilità ambientale nella gestione dei rifiuti urbani?",
+      "opciones": [
+        "In una responsabilità condivisa nel quadro della transizione ecologica urbana.",
+        "In un semplice slogan pubblicitario privo di effetti concreti.",
+        "In un'imposta straordinaria pagata solo dai negozianti."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'traduce la sostenibilità ambientale in una responsabilità condivisa.'"
+    }
+  ]
+}

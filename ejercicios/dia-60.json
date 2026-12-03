@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 60 - Un pomeriggio nei caffè storici italiani",
+  "titulo": "Sfida Quotidiana: Un pomeriggio nei caffè storici italiani (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è martedì 19 gennaio. A Torino, Venezia e Trieste molti cittadini entrano nei caffè storici, ordinano una cioccolata calda e leggono il giornale.",
+    "Ieri pomeriggio Anna ha portato sua cugina in un locale ottocentesco del centro e insieme hanno assaggiato il famoso bicerin torinese.",
+    "Chi gestisce questi locali antichi desidera che i visitatori rispettino l'atmosfera silenziosa e ammirino gli specchi e gli arredi originali.",
+    "Quando un turista chiede al cameriere la storia del locale, lui gliela racconta con orgoglio indicando le fotografie d'epoca alle pareti.",
+    "I caffè storici italiani hanno svolto per secoli il ruolo di salotti letterari e politici, favorendo il confronto tra scrittori, artisti e cittadini.",
+    "Tutelati come beni culturali viventi, questi spazi preservano la memoria civile delle città italiane attraverso la continuità di un rito quotidiano."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molti cittadini nei caffè storici di Torino, Venezia e Trieste?",
+      "opciones": [
+        "Ordinano una cioccolata calda e leggono il giornale.",
+        "Giocano a tennis tra i tavolini.",
+        "Comprano scarpe da corsa."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'ordinano una cioccolata calda e leggono il giornale.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno assaggiato ieri Anna e sua cugina nel locale ottocentesco?",
+      "opciones": [
+        "Il famoso bicerin torinese.",
+        "Una pizza ai quattro formaggi.",
+        "Un piatto di risotto allo zafferano."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'insieme hanno assaggiato il famoso bicerin torinese.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa desidera chi gestisce questi locali antichi?",
+      "opciones": [
+        "Che i visitatori rispettino l'atmosfera silenziosa e ammirino gli arredi originali.",
+        "Che tutti entrino correndo con la musica ad alto volume.",
+        "Che nessuno fotografi mai gli interni del locale."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'desidera che i visitatori rispettino l'atmosfera silenziosa e ammirino gli specchi e gli arredi originali.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il cameriere quando un turista gli chiede la storia del locale?",
+      "opciones": [
+        "Gliela racconta con orgoglio indicando le fotografie d'epoca alle pareti.",
+        "Gli risponde che il locale ha aperto ieri mattina.",
+        "Lo manda a cercare informazioni in municipio."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lui gliela racconta con orgoglio indicando le fotografie d'epoca alle pareti.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Quale ruolo hanno svolto per secoli i caffè storici italiani?",
+      "opciones": [
+        "Il ruolo di salotti letterari e politici per scrittori, artisti e cittadini.",
+        "Il ruolo di magazzini doganali per le merci straniere.",
+        "Il ruolo di uffici postali riservati all'esercito."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'hanno svolto per secoli il ruolo di salotti letterari e politici, favorendo il confronto tra scrittori, artisti e cittadini.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che modo questi spazi preservano la memoria civile delle città italiane?",
+      "opciones": [
+        "Attraverso la continuità di un rito quotidiano, tutelati come beni culturali viventi.",
+        "Vietando l'ingresso a chiunque non sia residente da almeno cinquant'anni.",
+        "Trasformandosi in musei chiusi dove non si servono più bevande."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'preservano la memoria civile delle città italiane attraverso la continuità di un rito quotidiano.'"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "actividad": "Reto 58 - La Cura (Franco Battiato)",
+  "titulo": "Sfida Musicale: La Cura (A1 → C2)",
+  "modo": "musica_y_texto",
+  "youtubeId": "cLJp-YJeuzc",
+  "parrafos": [
+    "Oggi è domenica 17 gennaio, giorno di Sant'Antonio Abate, tradizionale protettore degli animali e della cura. Ascolta 'La Cura' di Franco Battiato: una voce promette protezione e attenzione verso una persona speciale.",
+    "Nel corso della storia musicale italiana, questo brano pubblicato nel 1996 ha conquistato milioni di ascoltatori per la profondità delle sue parole.",
+    "Chi ama profondamente qualcuno desidera che l'altro sia protetto dalle paure e che trovi sempre pace e silenzio nei momenti difficili.",
+    "Quando una persona cara attraversa un periodo fragile, chi le vuole bene le offre tutta la propria pazienza e gliela dimostra con gesti concreti.",
+    "Attraverso immagini cosmiche e poetiche, Battiato eleva il concetto quotidiano di prendersi cura a una dimensione spirituale e universale.",
+    "Capolavoro della canzone d'autore italiana contemporanea, 'La Cura' fonde lirismo mistico, tensione filosofica e dolcezza melodica in un'ode assoluta alla dedizione."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa promette la voce della canzone verso una persona speciale?",
+      "opciones": [
+        "Protezione e attenzione.",
+        "Un viaggio in treno verso il nord.",
+        "Una nuova casa in montagna."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'una voce promette protezione e attenzione verso una persona speciale.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché questo brano pubblicato nel 1996 ha conquistato milioni di ascoltatori?",
+      "opciones": [
+        "Per la profondità delle sue parole.",
+        "Perché dura soltanto trenta secondi.",
+        "Perché è una marcia militare strumentale."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha conquistato milioni di ascoltatori per la profondità delle sue parole.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa desidera chi ama profondamente qualcuno secondo il terzo paragrafo?",
+      "opciones": [
+        "Che l'altro sia protetto dalle paure e trovi sempre pace e silenzio.",
+        "Che l'altro resti sempre solo senza aiuto.",
+        "Che non esistano mai momenti di calma."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'desidera che l'altro sia protetto dalle paure e che trovi sempre pace e silenzio nei momenti difficili.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Come dimostra la propria pazienza chi vuole bene a una persona cara in un momento fragile?",
+      "opciones": [
+        "Gliela dimostra con gesti concreti.",
+        "Le scrive soltanto una cartolina ogni dieci anni.",
+        "Aspetta che i problemi spariscano da soli."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'le offre tutta la propria pazienza e gliela dimostra con gesti concreti.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. A quale dimensione eleva Battiato il concetto di prendersi cura?",
+      "opciones": [
+        "A una dimensione spirituale e universale.",
+        "A un semplice obbligo burocratico.",
+        "A una regola valida solo nell'infanzia."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'eleva il concetto quotidiano di prendersi cura a una dimensione spirituale e universale.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quali elementi fonde 'La Cura' nella canzone d'autore contemporanea?",
+      "opciones": [
+        "Lirismo mistico, tensione filosofica e dolcezza melodica in un'ode alla dedizione.",
+        "Satira politica, ritmo elettronico da discoteca e gergo giovanile.",
+        "Cronaca sportiva e ballate popolari ottocentesche."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'fonde lirismo mistico, tensione filosofica e dolcezza melodica in un'ode assoluta alla dedizione.'"
+    }
+  ]
+}

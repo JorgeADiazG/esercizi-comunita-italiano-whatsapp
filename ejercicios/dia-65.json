@@ -1,0 +1,82 @@
+{
+  "actividad": "Reto 65 - Come nelle favole (Vasco Rossi)",
+  "titulo": "Sfida Musicale: Come nelle favole (A1 → C2)",
+  "modo": "musica_y_texto",
+  "youtubeId": "UrN3-lDk9Rs",
+  "parrafos": [
+    "Oggi è domenica 24 gennaio. Ascolta la canzone 'Come nelle favole' di Vasco Rossi: il cantante immagina una vita semplice insieme alla persona amata, dentro un bar a bere e a ridere o seduti sul divano.",
+    "Nel testo il protagonista ha pensato spesso a tutto quello che potrebbero fare insieme, lontani dalla fretta e dalle preoccupazioni quotidiane.",
+    "Chi sogna una relazione serena desidera che i gesti più semplici diventino speciali e che la complicità cresca giorno dopo giorno.",
+    "Quando nasce un progetto bello da condividere in due, chi ama non lo nasconde ma glielo racconta con sincerità guardando l'altro negli occhi.",
+    "Con una melodia intensa e diretta, Vasco Rossi ribalta la retorica eroica del rock per celebrare la poesia della normalità affettiva.",
+    "Pubblicato nel 2017, il brano sublima l'ordinario quotidiano — il bar, i vicini, il divano — in un ideale di felicità domestica autentica e priva di artifici."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Dove immagina di stare il cantante insieme alla persona amata?",
+      "opciones": [
+        "Dentro un bar a bere e a ridere o seduti sul divano.",
+        "Su una nave da crociera intorno al Polo Nord.",
+        "Dentro un ufficio pieno di documenti."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'dentro un bar a bere e a ridere o seduti sul divano.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. A che cosa ha pensato spesso il protagonista nel testo della canzone?",
+      "opciones": [
+        "A tutto quello che potrebbero fare insieme, lontani dalla fretta.",
+        "A come cambiare lavoro ogni mese.",
+        "A quanto costa un biglietto aereo per Tokyo."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha pensato spesso a tutto quello che potrebbero fare insieme, lontani dalla fretta'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa desidera chi sogna una relazione serena secondo il terzo paragrafo?",
+      "opciones": [
+        "Che i gesti più semplici diventino speciali e che la complicità cresca.",
+        "Che la vita sia sempre piena di avventure pericolose.",
+        "Che nessuno parli mai dei propri sentimenti."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'desidera che i gesti più semplici diventino speciali e che la complicità cresca giorno dopo giorno.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa chi ama quando nasce un progetto bello da condividere in due?",
+      "opciones": [
+        "Glielo racconta con sincerità guardando l'altro negli occhi.",
+        "Lo tiene segreto per tutta la vita.",
+        "Aspetta che lo scopra da solo leggendo il giornale."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'glielo racconta con sincerità guardando l'altro negli occhi.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa celebra Vasco Rossi ribaltando la retorica eroica del rock?",
+      "opciones": [
+        "La poesia della normalità affettiva.",
+        "La solitudine assoluta delle grandi metropoli.",
+        "Il successo economico nel mondo dello spettacolo."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'ribalta la retorica eroica del rock per celebrare la poesia della normalità affettiva.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che cosa viene sublimato l'ordinario quotidiano nell'ultimo paragrafo?",
+      "opciones": [
+        "In un ideale di felicità domestica autentica e priva di artifici.",
+        "In una critica severa contro le abitudini familiari.",
+        "In un ricordo nostalgico dell'infanzia scolastica."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'sublima l'ordinario quotidiano — il bar, i vicini, il divano — in un ideale di felicità domestica autentica e priva di artifici.'"
+    }
+  ]
+}

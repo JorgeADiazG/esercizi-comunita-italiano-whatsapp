@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 70 - La leggenda dei Giorni della Merla (29-31 gennaio)",
+  "titulo": "Sfida Quotidiana: La leggenda dei Giorni della Merla (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è venerdì 29 gennaio, il primo dei tre 'Giorni della Merla', considerati dalla tradizione i giorni più freddi dell'anno in Italia.",
+    "Secondo un'antica leggenda, una volta i merli avevano le piume bianche, ma per ripararsi dal gelo di fine gennaio si sono nascosti dentro un camino.",
+    "La storia racconta che i merli siano rimasti lì per tre giorni al caldo e che, uscendo il primo febbraio, avessero ormai le piume tutte nere per la fuliggine.",
+    "Quando i bambini chiedono perché oggi tutti i merli siano neri, chi conosce questa favola gliela racconta volentieri davanti al fuoco.",
+    "La leggenda della merla trasforma una semplice spiegazione naturalistica in un racconto poetico sul riparo, sulla sopravvivenza e sull'ingegno.",
+    "Attraverso il dispositivo eziologico della fiaba popolare, la tradizione orale italiana fonde osservazione ornitologica e mito stagionale in una narrazione senza tempo."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Come sono considerati dalla tradizione i 'Giorni della Merla' in Italia?",
+      "opciones": [
+        "I giorni più freddi dell'anno.",
+        "I giorni più caldi dell'estate.",
+        "I giorni dedicati alle gare di vela."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'considerati dalla tradizione i giorni più freddi dell'anno in Italia.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Dove si sono nascosti i merli secondo l'antica leggenda per ripararsi dal gelo?",
+      "opciones": [
+        "Dentro un camino.",
+        "Sotto una barca in spiaggia.",
+        "Dentro una grotta di ghiaccio."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'per ripararsi dal gelo di fine gennaio si sono nascosti dentro un camino.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Come avevano le piume i merli quando sono usciti dal camino il primo febbraio?",
+      "opciones": [
+        "Tutte nere per la fuliggine.",
+        "Azzurre e verdi come il mare.",
+        "Completamente trasparenti."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'avessero ormai le piume tutte nere per la fuliggine.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa succede quando i bambini chiedono perché oggi tutti i merli siano neri?",
+      "opciones": [
+        "Chi conosce questa favola gliela racconta volentieri davanti al fuoco.",
+        "Nessuno risponde perché la leggenda è vietata.",
+        "Vengono mandati a cercare merli bianchi nel bosco."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'chi conosce questa favola gliela racconta volentieri davanti al fuoco.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa trasforma una semplice spiegazione naturalistica la leggenda della merla?",
+      "opciones": [
+        "In un racconto poetico sul riparo, sulla sopravvivenza e sull'ingegno.",
+        "In un trattato scientifico sulla chimica della combustione.",
+        "In un elenco di regole per la caccia invernale."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'trasforma una semplice spiegazione naturalistica in un racconto poetico sul riparo, sulla sopravvivenza e sull'ingegno.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quali elementi fonde la tradizione orale italiana attraverso il dispositivo eziologico della fiaba?",
+      "opciones": [
+        "Osservazione ornitologica e mito stagionale in una narrazione senza tempo.",
+        "Cronaca giudiziaria e geografia marittima.",
+        "Architettura militare e poesia cavalleresca."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'fonde osservazione ornitologica e mito stagionale in una narrazione senza tempo.'"
+    }
+  ]
+}

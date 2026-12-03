@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 47 - Buon'Epifania! Arriva la Befana",
+  "titulo": "Sfida Quotidiana: Buon'Epifania! Arriva la Befana (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è mercoledì 6 gennaio, il giorno dell'Epifania! I bambini corrono in salotto, guardano dentro la calza e trovano tanti dolci colorati.",
+    "Stanotte la Befana è passata sui tetti delle case con il suo scialle vecchio e le scarpe rotte, ma ha lasciato sorrisi in ogni famiglia.",
+    "In Italia si dice: 'L'Epifania tutte le feste porta via', anche se molti preferiscono che l'atmosfera natalizia duri ancora qualche giorno.",
+    "Se un bambino chiede a sua madre un pezzetto di carbone dolce, lei glielo dà ridendo e gli ricorda di comportarsi bene tutto l'anno.",
+    "La figura della Befana mescola elementi popolari e simboli antichi legati al rinnovamento della natura dopo il solstizio d'inverno.",
+    "Dietro l'iconografia fiabesca della vecchietta sulla scopa sopravvive un archetipo agrario mediterraneo, in cui il vecchio anno si consuma per propiziare la fertilità del nuovo."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa trovano i bambini dentro la calza il 6 gennaio?",
+      "opciones": [
+        "Tanti dolci colorati.",
+        "Libri di grammatica latina.",
+        "Biglietti per il teatro."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'guardano dentro la calza e trovano tanti dolci colorati.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Come è passata la Befana stanotte sui tetti delle case?",
+      "opciones": [
+        "Con un abito elegante da sera.",
+        "Con il suo scialle vecchio e le scarpe rotte.",
+        "Con un ombrello giallo e gli occhiali da sole."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'è passata sui tetti delle case con il suo scialle vecchio e le scarpe rotte'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa dice il famoso proverbio italiano sul 6 gennaio?",
+      "opciones": [
+        "L'Epifania tutte le feste porta via.",
+        "Natale con i tuoi, Pasqua con chi vuoi.",
+        "Aprile dolce dormire."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'L'Epifania tutte le feste porta via'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa la madre quando il bambino le chiede un pezzetto di carbone dolce?",
+      "opciones": [
+        "Glielo dà ridendo e gli ricorda di comportarsi bene tutto l'anno.",
+        "Lo butta subito nella spazzatura.",
+        "Gli dice che il carbone dolce non esiste."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'lei glielo dà ridendo e gli ricorda di comportarsi bene tutto l'anno.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. A che cosa sono legati gli antichi simboli della Befana?",
+      "opciones": [
+        "Al rinnovamento della natura dopo il solstizio d'inverno.",
+        "Alla navigazione commerciale nel Mar Baltico.",
+        "Alla fondazione delle prime università medievali."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'simboli antichi legati al rinnovamento della natura dopo il solstizio d'inverno.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quale archetipo sopravvive dietro l'iconografia fiabesca della Befana?",
+      "opciones": [
+        "Un archetipo agrario mediterraneo in cui il vecchio anno si consuma per propiziare la fertilità del nuovo.",
+        "Una leggenda marinara legata alle repubbliche indiane.",
+        "Un racconto cavalleresco della corte francese."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'sopravvive un archetipo agrario mediterraneo, in cui il vecchio anno si consuma per propiziare la fertilità del nuovo.'"
+    }
+  ]
+}

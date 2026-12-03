@@ -1,0 +1,82 @@
+{
+  "actividad": "Reto 51 - Azzurro (Adriano Celentano)",
+  "titulo": "Sfida Musicale: Azzurro (A1 → C2)",
+  "modo": "musica_y_texto",
+  "youtubeId": "VLbi8UAWqNA",
+  "parrafos": [
+    "Oggi è domenica 10 gennaio. Ascolta la celebre canzone 'Azzurro' di Adriano Celentano: in pieno inverno, il protagonista cerca l'estate tutto l'anno mentre resta solo in città.",
+    "La sua compagna è partita per le spiagge e lui ha sentito fischiare un aeroplano sopra i tetti, pensando subito di prendere il treno per raggiungerla.",
+    "Anche se fuori fa freddo, chi ascolta questo brano desidera che torni presto il sole e che il cielo torni limpido e azzurro.",
+    "Quando un amico lontano ci chiede il testo di questa canzone classica, glielo mandiamo subito perché tutti in Italia la conoscono a memoria.",
+    "Scritta da Paolo Conte e interpretata da Adriano Celentano nel 1968, la canzone gioca sul contrasto malinconico e ironico tra la noia cittadina e il desiderio di evasione.",
+    "Diventata un vero inno popolare transgenerazionale, 'Azzurro' trasfigura la solitudine domenicale in un'immagine iconica della cultura musicale italiana del Novecento."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa cerca il protagonista della canzone tutto l'anno?",
+      "opciones": [
+        "L'estate.",
+        "Un ombrello nero.",
+        "Una nuova automobile."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'il protagonista cerca l'estate tutto l'anno mentre resta solo in città.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha sentito fischiare sopra i tetti il protagonista?",
+      "opciones": [
+        "Un aeroplano che se ne va.",
+        "Una nave nel porto.",
+        "Una campana della chiesa."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha sentito fischiare un aeroplano sopra i tetti'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa desidera chi ascolta questo brano in pieno inverno?",
+      "opciones": [
+        "Che torni presto il sole e che il cielo torni limpido e azzurro.",
+        "Che piova senza fermarsi fino a maggio.",
+        "Che i treni non partano mai dalla stazione."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'desidera che torni presto il sole e che il cielo torni limpido e azzurro.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa facciamo quando un amico lontano ci chiede il testo della canzone?",
+      "opciones": [
+        "Glielo mandiamo subito perché tutti in Italia la conoscono a memoria.",
+        "Gli diciamo che è una canzone segreta.",
+        "Lo invitiamo a cercarlo in un dizionario di matematica."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'glielo mandiamo subito perché tutti in Italia la conoscono a memoria.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Su quale contrasto gioca il testo scritto da Paolo Conte?",
+      "opciones": [
+        "Tra la noia cittadina e il desiderio di evasione.",
+        "Tra la cucina tradizionale e l'architettura moderna.",
+        "Tra la vita in montagna e il lavoro in fabbrica."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'gioca sul contrasto malinconico e ironico tra la noia cittadina e il desiderio di evasione.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che modo 'Azzurro' è entrata nella storia culturale italiana?",
+      "opciones": [
+        "Trasfigurando la solitudine domenicale in un'immagine iconica della musica italiana del Novecento.",
+        "Restando un brano sperimentale noto solo a pochi critici.",
+        "Venendo eseguita esclusivamente durante le cerimonie ufficiali dello Stato."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'trasfigura la solitudine domenicale in un'immagine iconica della cultura musicale italiana del Novecento.'"
+    }
+  ]
+}

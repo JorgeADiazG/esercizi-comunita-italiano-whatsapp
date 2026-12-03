@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 45 - Il rientro in città dopo le feste",
+  "titulo": "Sfida Quotidiana: Il rientro in città dopo le feste (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è lunedì 4 gennaio. Molti italiani tornano dalle vacanze di Natale, aprono le valigie e riprendono i mezzi pubblici per andare al lavoro.",
+    "Ieri sera le stazioni dei treni e le autostrade erano piene perché migliaia di viaggiatori sono rientrati dal sud verso le grandi città del nord.",
+    "Anche se alcuni colleghi preferiscono che la settimana inizi con calma, in ufficio arrivano già le prime telefonate e i primi messaggi dell'anno.",
+    "Quando un collega dimentica la password del computer dopo le vacanze, il tecnico gliela reimposta in pochi minuti con un sorriso.",
+    "Il rientro dopo la pausa invernale segna spesso una fase di transizione lenta, in cui la mente cerca di riallinearsi ai ritmi della produttività.",
+    "Nel calendario sociale italiano, i primi giorni feriali di gennaio costituiscono una zona cuscinetto sospesa tra l'inerzia festiva e la piena ripresa istituzionale."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molti italiani il lunedì 4 gennaio?",
+      "opciones": [
+        "Tornano dalle vacanze e riprendono i mezzi pubblici per andare al lavoro.",
+        "Partono tutti per le vacanze estive al mare.",
+        "Festeggiano il Carnevale in piazza."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'Molti italiani tornano dalle vacanze di Natale, aprono le valigie e riprendono i mezzi pubblici per andare al lavoro.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché ieri sera le stazioni e le autostrade erano piene?",
+      "opciones": [
+        "Perché c'era uno sciopero generale di tutti i negozi.",
+        "Perché migliaia di viaggiatori sono rientrati dal sud verso le grandi città del nord.",
+        "Perché tutti andavano allo stadio a vedere una finale."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'migliaia di viaggiatori sono rientrati dal sud verso le grandi città del nord.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa preferiscono alcuni colleghi all'inizio della settimana?",
+      "opciones": [
+        "Che la settimana inizi con calma.",
+        "Che l'ufficio resti chiuso fino ad aprile.",
+        "Che nessuno risponda mai al telefono."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'alcuni colleghi preferiscono che la settimana inizi con calma'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il tecnico quando un collega dimentica la password?",
+      "opciones": [
+        "Gliela reimposta in pochi minuti con un sorriso.",
+        "Gli compra un computer nuovo il giorno dopo.",
+        "Gli chiede di scrivere una lettera al direttore."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'il tecnico gliela reimposta in pochi minuti con un sorriso.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa caratterizza il rientro dopo la pausa invernale?",
+      "opciones": [
+        "Una fase di transizione lenta in cui la mente cerca di riallinearsi ai ritmi della produttività.",
+        "Un cambiamento immediato e privo di qualsiasi fatica.",
+        "L'abbandono definitivo di ogni progetto lavorativo."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'segna spesso una fase di transizione lenta, in cui la mente cerca di riallinearsi ai ritmi della produttività.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Come vengono definiti i primi giorni feriali di gennaio nel calendario sociale italiano?",
+      "opciones": [
+        "Una zona cuscinetto sospesa tra l'inerzia festiva e la piena ripresa istituzionale.",
+        "Il periodo di massima attività commerciale dell'intero anno.",
+        "Una settimana dedicata esclusivamente alle elezioni nazionali."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'costituiscono una zona cuscinetto sospesa tra l'inerzia festiva e la piena ripresa istituzionale.'"
+    }
+  ]
+}

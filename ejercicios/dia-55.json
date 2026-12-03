@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 55 - Pomeriggio di studio in biblioteca",
+  "titulo": "Sfida Quotidiana: Pomeriggio di studio in biblioteca (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è giovedì 14 gennaio. Nelle città universitarie italiane gli studenti entrano in biblioteca, cercano un posto libero e studiano in silenzio.",
+    "Ieri pomeriggio Sara ha prenotato un'aula studio online ed è rimasta lì fino alle sette per preparare l'esame di letteratura italiana.",
+    "I bibliotecari chiedono che tutti tengano il telefono silenzioso affinché l'ambiente resti tranquillo e concentrato.",
+    "Quando uno studente non trova un volume antico sullo scaffale aperto, il bibliotecario glielo porta dal deposito dopo pochi minuti.",
+    "In inverno le biblioteche pubbliche diventano rifugi caldi e accoglienti, dove il tempo dello studio si intreccia con la vita civica.",
+    "Accessibile e gratuita, la sala di lettura incarna una delle espressioni più concrete della democrazia culturale europea."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno gli studenti quando entrano in biblioteca?",
+      "opciones": [
+        "Cercano un posto libero e studiano in silenzio.",
+        "Organizzano una festa con la musica alta.",
+        "Vendono biglietti del teatro."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'cercano un posto libero e studiano in silenzio.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché Sara è rimasta in biblioteca fino alle sette ieri pomeriggio?",
+      "opciones": [
+        "Per preparare l'esame di letteratura italiana.",
+        "Per aspettare che smettesse di nevicare.",
+        "Per incontrare un gruppo di turisti."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'è rimasta lì fino alle sette per preparare l'esame di letteratura italiana.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa chiedono i bibliotecari agli studenti?",
+      "opciones": [
+        "Che tutti tengano il telefono silenzioso.",
+        "Che leggano ad alta voce ogni capitolo.",
+        "Che lascino i libri fuori dall'edificio."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'chiedono che tutti tengano il telefono silenzioso'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il bibliotecario quando uno studente non trova un volume antico sullo scaffale?",
+      "opciones": [
+        "Glielo porta dal deposito dopo pochi minuti.",
+        "Gli dice che il libro è stato bruciato.",
+        "Lo manda a comprarlo in un'altra città."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'il bibliotecario glielo porta dal deposito dopo pochi minuti.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa diventano le biblioteche pubbliche durante l'inverno?",
+      "opciones": [
+        "Rifugi caldi e accoglienti dove lo studio si intreccia con la vita civica.",
+        "Edifici chiusi al pubblico fino alla primavera.",
+        "Archivi riservati esclusivamente ai professori emeriti."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'diventano rifugi caldi e accoglienti, dove il tempo dello studio si intreccia con la vita civica.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa incarna la sala di lettura nell'ultimo paragrafo?",
+      "opciones": [
+        "Una delle espressioni più concrete della democrazia culturale europea.",
+        "Un privilegio riservato a chi possiede titoli accademici.",
+        "Un'istituzione obsoleta superata dal commercio digitale."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'incarna una delle espressioni più concrete della democrazia culturale europea.'"
+    }
+  ]
+}

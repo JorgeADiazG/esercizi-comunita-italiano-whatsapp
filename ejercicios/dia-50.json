@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 50 - Sabato pomeriggio tra librerie e vetrine",
+  "titulo": "Sfida Quotidiana: Sabato pomeriggio tra librerie e vetrine (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è sabato 9 gennaio. Nel pomeriggio molti amici passeggiano lungo il corso principale, guardano le vetrine e entrano in libreria.",
+    "Ieri sera Chiara e Luca hanno deciso di incontrarsi in piazza alle cinque per scegliere insieme un romanzo da leggere questo mese.",
+    "Chiara spera che il libraio abbia ancora l'ultima edizione illustrata di un classico italiano che cerca da settimane.",
+    "Quando il libraio trova l'ultima copia sullo scaffale in alto, la prende con cura e gliela porge con il segnalibro in omaggio.",
+    "Il sabato pomeriggio nei centri storici italiani conserva il gusto lento della 'vasca', la passeggiata informale lungo la via principale.",
+    "Al di là della finalità commerciale, il passeggio sabatino costituisce un rito urbano di riconoscimento reciproco che preserva la vitalità dello spazio pubblico."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Dove passeggiano molti amici il sabato pomeriggio?",
+      "opciones": [
+        "Lungo il corso principale, guardando le vetrine ed entrando in libreria.",
+        "Sulla spiaggia sotto l'ombrellone.",
+        "Dentro una fabbrica chiusa."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'passeggiano lungo il corso principale, guardano le vetrine e entrano in libreria.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Perché Chiara e Luca hanno deciso di incontrarsi in piazza alle cinque?",
+      "opciones": [
+        "Per prendere un aereo per Parigi.",
+        "Per scegliere insieme un romanzo da leggere questo mese.",
+        "Per comprare una bicicletta nuova."
+      ],
+      "correcta": 1,
+      "explicacion": "Segundo párrafo (A2): 'hanno deciso di incontrarsi in piazza alle cinque per scegliere insieme un romanzo da leggere questo mese.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa spera Chiara entrando in libreria?",
+      "opciones": [
+        "Che il libraio abbia ancora l'ultima edizione illustrata di un classico italiano.",
+        "Che la libreria venda soltanto giornali sportivi.",
+        "Che tutti i libri siano scritti in latino antico."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'spera che il libraio abbia ancora l'ultima edizione illustrata di un classico italiano'."
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il libraio quando trova l'ultima copia sullo scaffale?",
+      "opciones": [
+        "La prende con cura e gliela porge con il segnalibro in omaggio.",
+        "La mette da parte per venderla l'anno seguente.",
+        "Dice che non è in vendita."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'la prende con cura e gliela porge con il segnalibro in omaggio.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa indica in Italia l'espressione informale 'fare la vasca'?",
+      "opciones": [
+        "La passeggiata lenta avanti e indietro lungo la via principale del centro.",
+        "Nuotare in piscina alle sei del mattino.",
+        "Pulire il pavimento di casa prima di cena."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'la \"vasca\", la passeggiata informale lungo la via principale.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Qual è la funzione profonda del passeggio sabatino nello spazio urbano?",
+      "opciones": [
+        "È un rito urbano di riconoscimento reciproco che preserva la vitalità dello spazio pubblico.",
+        "È un obbligo amministrativo regolato dai comuni italiani.",
+        "È una pratica recente importata esclusivamente dai centri commerciali."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'costituisce un rito urbano di riconoscimento reciproco che preserva la vitalità dello spazio pubblico.'"
+    }
+  ]
+}

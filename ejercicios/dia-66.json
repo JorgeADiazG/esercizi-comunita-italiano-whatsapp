@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 66 - La sessione invernale agli esami universitari",
+  "titulo": "Sfida Quotidiana: La sessione invernale agli esami (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è lunedì 25 gennaio. Nelle università italiane gli studenti ripassano gli appunti, bevono molto caffè e sostengono gli esami della sessione invernale.",
+    "Stamattina Chiara ha superato l'esame orale di storia contemporanea e subito dopo ha chiamato i suoi genitori per dare la bella notizia.",
+    "Prima di entrare in aula, ogni studente spera che il professore faccia domande chiare e che la memoria non tradisca proprio sul più bello.",
+    "Quando un compagno di corso non ha gli appunti dell'ultima lezione, chi li ha presi con ordine glieli fotocopia volentieri il giorno prima dell'appello.",
+    "La sessione d'esami invernale rappresenta un banco di prova intenso, in cui il metodo di studio individuale si confronta con la gestione dell'ansia.",
+    "Nel sistema universitario italiano, il colloquio orale costituisce un rito accademico di verifica argomentativa che mette alla prova padronanza lessicale e lucidità espositiva."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno gli studenti universitari italiani a fine gennaio?",
+      "opciones": [
+        "Ripassano gli appunti e sostengono gli esami della sessione invernale.",
+        "Partono tutti per le vacanze estive in Sardegna.",
+        "Chiudono le aule fino a ottobre."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'ripassano gli appunti, bevono molto caffè e sostengono gli esami della sessione invernale.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa ha fatto Chiara stamattina dopo aver superato l'esame orale?",
+      "opciones": [
+        "Ha chiamato i suoi genitori per dare la bella notizia.",
+        "Ha buttato via tutti i libri di storia.",
+        "È andata subito a dormire per tre giorni."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'ha chiamato i suoi genitori per dare la bella notizia.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa spera ogni studente prima di entrare in aula?",
+      "opciones": [
+        "Che il professore faccia domande chiare e che la memoria non tradisca.",
+        "Che l'esame venga rimandato di cinque anni.",
+        "Che non ci sia nessun docente in aula."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'spera che il professore faccia domande chiare e che la memoria non tradisca proprio sul più bello.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa un compagno di corso se un altro studente non ha gli appunti dell'ultima lezione?",
+      "opciones": [
+        "Glieli fotocopia volentieri il giorno prima dell'appello.",
+        "Gli dice di cambiare facoltà universitaria.",
+        "Nasconde il quaderno nello zaino."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'glieli fotocopia volentieri il giorno prima dell'appello.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa si confronta durante la sessione d'esami invernale?",
+      "opciones": [
+        "Il metodo di studio individuale con la gestione dell'ansia.",
+        "La cucina regionale con il turismo balneare.",
+        "L'architettura medievale con la botanica."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'il metodo di studio individuale si confronta con la gestione dell'ansia.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa mette alla prova il colloquio orale nel sistema universitario italiano?",
+      "opciones": [
+        "Padronanza lessicale e lucidità espositiva attraverso una verifica argomentativa.",
+        "Esclusivamente la velocità di scrittura al computer.",
+        "La capacità di disegnare mappe geografiche a memoria."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'mette alla prova padronanza lessicale e lucidità espositiva.'"
+    }
+  ]
+}

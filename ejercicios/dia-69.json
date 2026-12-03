@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 69 - Aspettando i Giorni della Merla: il freddo di fine gennaio",
+  "titulo": "Sfida Quotidiana: Aspettando i Giorni della Merla (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è giovedì 28 gennaio. Domani iniziano i famosi 'Giorni della Merla': in tutta Italia le persone controllano il meteo e preparano cappotti e sciarpe pesanti.",
+    "Negli ultimi giorni le temperature sono scese molto al nord e sulle montagne ha nevicato abbondantemente.",
+    "Secondo il proverbio popolare, se i Giorni della Merla sono molto freddi, significa che la primavera arrivi poi bella e mite.",
+    "Quando una nonna vede il nipote uscire senza sciarpa in queste mattine gelide, prende subito una sciarpa di lana e gliela mette intorno al collo.",
+    "La meteorologia popolare italiana racchiude secoli di osservazione contadina, offrendo un modo narrativo e affettuoso per interpretare il passaggio delle stagioni.",
+    "Nel patrimonio paremiologico italiano, i pronostici legati alla fine di gennaio testimoniano il tentativo ancestrale di addomesticare l'imprevedibilità climatica attraverso la saggezza proverbiale."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa preparano le persone in Italia prima dei 'Giorni della Merla'?",
+      "opciones": [
+        "Cappotti e sciarpe pesanti.",
+        "Costumi da bagno e occhiali da sole.",
+        "Ventagli di carta e sandali estivi."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'le persone controllano il meteo e preparano cappotti e sciarpe pesanti.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa è successo negli ultimi giorni al nord e sulle montagne?",
+      "opciones": [
+        "Le temperature sono scese molto e sulle montagne ha nevicato abbondantemente.",
+        "È arrivato un caldo tropicale di trentacinque gradi.",
+        "Tutti i laghi si sono asciugati per il sole."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'le temperature sono scese molto al nord e sulle montagne ha nevicato abbondantemente.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa significa il proverbio se i Giorni della Merla sono molto freddi?",
+      "opciones": [
+        "Che la primavera arriverà poi bella e mite.",
+        "Che l'inverno durerà fino a settembre.",
+        "Che non pioverà più per dieci anni."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'significa che la primavera arrivi poi bella e mite.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa la nonna quando vede il nipote uscire senza sciarpa?",
+      "opciones": [
+        "Prende subito una sciarpa di lana e gliela mette intorno al collo.",
+        "Gli apre la finestra della camera da letto.",
+        "Gli consiglia di mettere una maglietta a maniche corte."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'prende subito una sciarpa di lana e gliela mette intorno al collo.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa racchiude la meteorologia popolare italiana?",
+      "opciones": [
+        "Secoli di osservazione contadina per interpretare il passaggio delle stagioni.",
+        "I dati satellitari raccolti negli ultimi due anni.",
+        "Le regole ufficiali della navigazione aerea."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'racchiude secoli di osservazione contadina, offrendo un modo narrativo e affettuoso per interpretare il passaggio delle stagioni.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Che cosa testimoniano i pronostici legati alla fine di gennaio nel patrimonio paremiologico?",
+      "opciones": [
+        "Il tentativo ancestrale di addomesticare l'imprevedibilità climatica attraverso la saggezza proverbiale.",
+        "L'assenza totale di interesse per i fenomeni atmosferici nella cultura rurale.",
+        "Una legge agraria imposta durante il Rinascimento."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'testimoniano il tentativo ancestrale di addomesticare l'imprevedibilità climatica attraverso la saggezza proverbiale.'"
+    }
+  ]
+}

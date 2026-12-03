@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 48 - Via le decorazioni e via ai saldi invernali",
+  "titulo": "Sfida Quotidiana: Via le decorazioni e via ai saldi (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è giovedì 7 gennaio. In tante case italiane le persone tolgono le luci dell'albero di Natale, chiudono le scatole e puliscono il salotto.",
+    "Molti studenti oggi sono tornati a scuola dopo le vacanze e hanno raccontato ai compagni i regali ricevuti durante le feste.",
+    "In questi giorni iniziano anche i saldi invernali, e i commercianti sperano che i clienti entrino nei negozi del centro per fare acquisti.",
+    "Se vedi un cappotto elegante in vetrina ma non trovi la tua taglia, il commesso te la cerca subito in magazzino.",
+    "Il passaggio dal clima festivo ai saldi di gennaio riattiva immediatamente il commercio urbano, spostando l'attenzione dal dono familiare all'acquisto personale.",
+    "Con lo smantellamento degli addobbi domestici e l'apertura delle vendite promozionali, lo spazio cittadino abbandona la dimensione rituale per rientrare nella logica del consumo."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cosa fanno molte persone in casa il 7 gennaio?",
+      "opciones": [
+        "Tolgono le luci dell'albero di Natale e puliscono il salotto.",
+        "Comprano un nuovo abete per il giardino.",
+        "Preparano la cena della vigilia di Natale."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'tolgono le luci dell'albero di Natale, chiudono le scatole e puliscono il salotto.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno fatto oggi molti studenti tornati a scuola?",
+      "opciones": [
+        "Hanno raccontato ai compagni i regali ricevuti durante le feste.",
+        "Hanno fatto gli esami finali di giugno.",
+        "Hanno organizzato una gita al mare."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno raccontato ai compagni i regali ricevuti durante le feste.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sperano i commercianti con l'inizio dei saldi invernali?",
+      "opciones": [
+        "Che i clienti entrino nei negozi del centro per fare acquisti.",
+        "Che nessuno visiti le strade del centro storico.",
+        "Che i negozi restino chiusi tutto il mese."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'i commercianti sperano che i clienti entrino nei negozi del centro per fare acquisti.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fa il commesso se non trovi la tua taglia di cappotto in negozio?",
+      "opciones": [
+        "Te la cerca subito in magazzino.",
+        "Ti dice di tornare l'inverno prossimo.",
+        "Ti vende una taglia sbagliata senza dirtelo."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'il commesso te la cerca subito in magazzino.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Come cambia l'attenzione dei consumatori con i saldi di gennaio?",
+      "opciones": [
+        "Si sposta dal dono familiare all'acquisto personale.",
+        "Passa dai vestiti invernali ai costumi da bagno.",
+        "Si concentra esclusivamente sui viaggi intercontinentali."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'spostando l'attenzione dal dono familiare all'acquisto personale.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quale trasformazione attraversa lo spazio cittadino dopo l'Epifania?",
+      "opciones": [
+        "Abbandona la dimensione rituale delle feste per rientrare nella logica del consumo.",
+        "Diventa un museo all'aperto privo di attività commerciali.",
+        "Perde ogni contatto con le abitudini quotidiane dei residenti."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'lo spazio cittadino abbandona la dimensione rituale per rientrare nella logica del consumo.'"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "actividad": "Reto 62 - Il rogo della Giubiana: salutare l'inverno",
+  "titulo": "Sfida Quotidiana: Il rogo della Giubiana (A1 → C2)",
+  "modo": "lectura_progresiva",
+  "parrafos": [
+    "Oggi è giovedì 21 gennaio. In molti paesi della Lombardia e del Piemonte gli abitanti preparano una grande bambola di paglia chiamata 'Giubiana' per una festa popolare.",
+    "Negli ultimi giorni le associazioni locali hanno costruito il fantoccio con vestiti vecchi e hanno invitato le famiglie a partecipare alla serata in piazza.",
+    "La tradizione vuole che bruciare la Giubiana scacci il freddo e i problemi dell'inverno affinché arrivi presto una primavera generosa.",
+    "Dopo il falò si serve il risotto con la luganega, e se un ospite non ha ancora assaggiato questo piatto tipico, i volontari glielo offrono con un bicchiere di vino caldo.",
+    "Le feste popolari di gennaio mantengono viva la memoria rurale delle regioni settentrionali, trasformando il rigore invernale in un momento di coesione comunitaria.",
+    "Nel calendario folclorico padano, il rogo rituale del fantoccio femminile rielabora antichi riti apotropaici volti a espellere la sterilità invernale e propiziare il nuovo ciclo vegetativo."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Che cos'è la 'Giubiana' preparata in molti paesi della Lombardia e del Piemonte?",
+      "opciones": [
+        "Una grande bambola di paglia per una festa popolare.",
+        "Una torta al cioccolato con le fragole.",
+        "Una barca a vela per regate estive."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'preparano una grande bambola di paglia chiamata \"Giubiana\" per una festa popolare.'"
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Che cosa hanno fatto negli ultimi giorni le associazioni locali?",
+      "opciones": [
+        "Hanno costruito il fantoccio con vestiti vecchi e invitato le famiglie in piazza.",
+        "Hanno chiuso la piazza principale per lavori stradali.",
+        "Hanno organizzato una gara di nuoto nel lago ghiacciato."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'hanno costruito il fantoccio con vestiti vecchi e hanno invitato le famiglie a partecipare alla serata in piazza.'"
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Perché secondo la tradizione si brucia la Giubiana?",
+      "opciones": [
+        "Affinché scacci il freddo e arrivi presto una primavera generosa.",
+        "Per illuminare l'aeroporto durante la notte.",
+        "Per segnalare l'inizio delle vacanze estive."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'vuole che bruciare la Giubiana scacci il freddo e i problemi dell'inverno affinché arrivi presto una primavera generosa.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che cosa fanno i volontari se un ospite non ha ancora assaggiato il risotto con la luganega?",
+      "opciones": [
+        "Glielo offrono con un bicchiere di vino caldo.",
+        "Gli dicono che il risotto è finito all'alba.",
+        "Gli chiedono di cucinarlo da solo in piazza."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'i volontari glielo offrono con un bicchiere di vino caldo.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. In che cosa trasformano il rigore invernale queste feste popolari di gennaio?",
+      "opciones": [
+        "In un momento di coesione comunitaria che mantiene viva la memoria rurale.",
+        "In una competizione sportiva riservata ai professionisti.",
+        "In una fiera commerciale dedicata all'elettronica."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'trasformando il rigore invernale in un momento di coesione comunitaria.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. Quale funzione rituale rielabora il rogo del fantoccio nel calendario folclorico padano?",
+      "opciones": [
+        "Antichi riti apotropaici volti a espellere la sterilità invernale e propiziare il ciclo vegetativo.",
+        "Cerimonie feudali legate alla riscossione delle imposte agrarie.",
+        "Rappresentazioni teatrali nate nelle corti rinascimentali."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'rielabora antichi riti apotropaici volti a espellere la sterilità invernale e propiziare il nuovo ciclo vegetativo.'"
+    }
+  ]
+}

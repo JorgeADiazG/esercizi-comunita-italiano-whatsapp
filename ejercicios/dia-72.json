@@ -1,0 +1,82 @@
+{
+  "actividad": "Reto 72 - La vita è bella (Nicola Piovani)",
+  "titulo": "Sfida Musicale: La vita è bella (A1 → C2)",
+  "modo": "musica_y_texto",
+  "youtubeId": "iy1UWQid6JE",
+  "parrafos": [
+    "Oggi è domenica 31 gennaio, l'ultimo giorno di gennaio e dei Giorni della Merla. Ascolta il celebre tema 'La vita è bella' composto da Nicola Piovani: una melodia dolce e luminosa che accompagna lo sguardo verso la fine dell'inverno.",
+    "Nel 1999 questa colonna sonora ha vinto il premio Oscar ed è diventata uno dei brani strumentali italiani più amati nel mondo.",
+    "Anche nelle giornate più fredde dell'anno, chi ascolta questa musica sente che la speranza resti viva e che la bellezza trovi sempre spazio.",
+    "Quando un amico attraversa una giornata grigia a fine gennaio, mandargli questa melodia è un modo semplice per dirgli che non è solo.",
+    "Attraverso un valzer lieve e malinconico insieme, Piovani riesce a tenere in equilibrio la tenerezza dello sguardo e la memoria della storia.",
+    "Capolavoro della musica per il cinema italiano, il tema di Piovani trasforma una semplice cellula melodica in un emblema universale di resilienza e grazia poetica."
+  ],
+  "preguntas": [
+    {
+      "nivel": "A1",
+      "pregunta": "1. Chi ha composto il celebre tema musicale 'La vita è bella'?",
+      "opciones": [
+        "Nicola Piovani.",
+        "Giuseppe Verdi.",
+        "Antonio Vivaldi."
+      ],
+      "correcta": 0,
+      "explicacion": "Primer párrafo (A1): 'composto da Nicola Piovani'."
+    },
+    {
+      "nivel": "A2",
+      "pregunta": "2. Quale importante premio ha vinto questa colonna sonora nel 1999?",
+      "opciones": [
+        "Il premio Oscar.",
+        "Il Giro d'Italia.",
+        "La Coppa del Mondo di calcio."
+      ],
+      "correcta": 0,
+      "explicacion": "Segundo párrafo (A2): 'Nel 1999 questa colonna sonora ha vinto il premio Oscar'."
+    },
+    {
+      "nivel": "B1",
+      "pregunta": "3. Che cosa sente chi ascolta questa musica anche nelle giornate più fredde?",
+      "opciones": [
+        "Che la speranza resti viva e che la bellezza trovi sempre spazio.",
+        "Che l'inverno non finirà mai più.",
+        "Che è meglio chiudersi in casa senza ascoltare musica."
+      ],
+      "correcta": 0,
+      "explicacion": "Tercer párrafo (B1): 'sente che la speranza resti viva e che la bellezza trovi sempre spazio.'"
+    },
+    {
+      "nivel": "B2",
+      "pregunta": "4. Che effetto ha mandare questa melodia a un amico in una giornata grigia?",
+      "opciones": [
+        "È un modo semplice per dirgli che non è solo.",
+        "Serve a ricordargli gli esami dell'anno scorso.",
+        "Lo convince a spegnere il telefono per tutto il mese."
+      ],
+      "correcta": 0,
+      "explicacion": "Cuarto párrafo (B2): 'mandargli questa melodia è un modo semplice per dirgli che non è solo.'"
+    },
+    {
+      "nivel": "C1",
+      "pregunta": "5. Che cosa riesce a tenere in equilibrio Piovani attraverso questo valzer?",
+      "opciones": [
+        "La tenerezza dello sguardo e la memoria della storia.",
+        "Il rumore del traffico urbano e il silenzio della montagna.",
+        "La cucina tradizionale e la pittura astratta."
+      ],
+      "correcta": 0,
+      "explicacion": "Quinto párrafo (C1): 'riesce a tenere in equilibrio la tenerezza dello sguardo e la memoria della storia.'"
+    },
+    {
+      "nivel": "C2",
+      "pregunta": "6. In che cosa trasforma una semplice cellula melodica il tema di Piovani?",
+      "opciones": [
+        "In un emblema universale di resilienza e grazia poetica.",
+        "In un esercizio tecnico riservato alle orchestre sinfoniche.",
+        "In una marcia cerimoniale per eventi sportivi."
+      ],
+      "correcta": 0,
+      "explicacion": "Sexto párrafo (C2): 'trasforma una semplice cellula melodica in un emblema universale di resilienza e grazia poetica.'"
+    }
+  ]
+}
