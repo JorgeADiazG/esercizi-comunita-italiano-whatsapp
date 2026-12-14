@@ -326,6 +326,14 @@
       border-left: 4px solid var(--rojo);
       background: #fef2f2;
     }
+
+    .bloque-parrafo { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px dashed var(--borde); }
+    .bloque-parrafo:last-child { border-bottom: none; }
+    .acciones-oral { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+    .btn-oral { border:1px solid var(--borde); background:#f8fafc; color:var(--oscuro); border-radius:8px; padding:8px 12px; font-size:.88rem; font-weight:600; cursor:pointer; }
+    .btn-oral.grabando { background:#fef2f2; border-color:var(--rojo); color:var(--rojo); }
+    .audio-propio { width:100%; margin-top:8px; display:none; }
+    .estado-oral { font-size:.82rem; color:var(--gris); margin-top:6px; min-height:1em; }
   </style>
 </head>
 <body>
@@ -339,26 +347,16 @@
   </header>
 
   <section id="pantalla-estimulo" class="pantalla activa">
-    <div class="aviso-instruccion" id="instruccion-estimulo">
-      Desliza hasta el final del texto (o escúchalo completo) para habilitar las preguntas. Si regresas durante el cuestionario, quedará registrado en tu resultado final.
-    </div>
 
     <div id="contenedor-video" class="caja-video" style="display: none;">
       <iframe id="iframe-video" src="" title="Video musicale italiano" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
     <div class="barra-audio" id="barra-audio">
-      <button type="button" id="btn-audio-toggle" class="btn-audio">
-        🔊 Escuchar
-      </button>
-      <button type="button" id="btn-audio-stop" class="btn-audio detener" style="display: none;">
-        ⏹ Detener
-      </button>
-      <select id="select-voz" class="select-audio" title="Elegir voz en italiano"></select>
       <select id="select-velocidad" class="select-audio" title="Velocidad de lectura">
         <option value="0.75">0.75x (Lento)</option>
-        <option value="0.88" selected>0.88x (Natural)</option>
-        <option value="1.0">1.0x (Normal)</option>
+        <option value="0.88">0.88x (Natural)</option>
+        <option value="1.0" selected>1.0x (Normal)</option>
         <option value="1.15">1.15x (Rápido)</option>
       </select>
     </div>
@@ -597,8 +595,6 @@
     const estadoLectura = document.getElementById("estado-lectura");
     const cajaLectura = document.getElementById("contenedor-texto");
     const barraAudio = document.getElementById("barra-audio");
-    const btnAudioToggle = document.getElementById("btn-audio-toggle");
-    const btnAudioStop = document.getElementById("btn-audio-stop");
     const selectVoz = document.getElementById("select-voz");
     const selectVelocidad = document.getElementById("select-velocidad");
 
@@ -613,7 +609,129 @@
     }
 
     const contenedorParrafos = document.getElementById("parrafos-lectura");
-    contenedorParrafos.innerHTML = (CONFIG.parrafos || []).map((p, idx) => `<p data-idx="${idx}">${p}</p>`).join("");
+    contenedorParrafos.innerHTML = "";
+    (CONFIG.parrafos || []).forEach((textoParrafo, idx) => {
+      const bloque = document.createElement("div");
+      bloque.className = "bloque-parrafo";
+      const parrafo = document.createElement("p");
+      parrafo.dataset.idx = String(idx);
+      parrafo.textContent = textoParrafo;
+      const acciones = document.createElement("div");
+      acciones.className = "acciones-oral";
+      const btnEscuchar = document.createElement("button");
+      btnEscuchar.type = "button";
+      btnEscuchar.className = "btn-oral";
+      btnEscuchar.textContent = "🔊 Escuchar párrafo";
+      const btnGrabar = document.createElement("button");
+      btnGrabar.type = "button";
+      btnGrabar.className = "btn-oral";
+      btnGrabar.textContent = "🎙️ Grabar mi lectura";
+      const audioParrafo = document.createElement("audio");
+      audioParrafo.preload = "none";
+      audioParrafo.src = `audios/dia-${diaSolicitado}-p${idx + 1}.mp3`;
+      const audioPropio = document.createElement("audio");
+      audioPropio.className = "audio-propio";
+      audioPropio.controls = true;
+      const estadoOral = document.createElement("div");
+      estadoOral.className = "estado-oral";
+      btnEscuchar.addEventListener("click", () => escucharParrafo(idx, btnEscuchar, estadoOral, audioParrafo));
+      btnGrabar.addEventListener("click", () => alternarGrabacion(idx, btnGrabar, audioPropio, estadoOral));
+      acciones.append(btnEscuchar, btnGrabar);
+      bloque.append(parrafo, acciones, audioParrafo, audioPropio, estadoOral);
+      contenedorParrafos.appendChild(bloque);
+    });
+
+    let escuchaActual = null; // { indice, btn, estadoOral, audio }
+
+    function reiniciarBotonEscucha() {
+      if (escuchaActual) {
+        escuchaActual.audio.pause();
+        escuchaActual.btn.textContent = "🔊 Escuchar párrafo";
+      }
+      escuchaActual = null;
+      limpiarResaltadoParrafos();
+    }
+
+    function escucharParrafo(indice, btnEscuchar, estadoOral, audioParrafo) {
+      if (escuchaActual && escuchaActual.indice === indice) {
+        if (!audioParrafo.paused) {
+          audioParrafo.pause();
+          btnEscuchar.textContent = "▶️ Reanudar";
+          estadoOral.textContent = "En pausa. Haz clic en Reanudar para seguir donde iba.";
+        } else {
+          audioParrafo.playbackRate = parseFloat(selectVelocidad.value || "1.0");
+          audioParrafo.play();
+          btnEscuchar.textContent = "⏸ Pausar";
+          estadoOral.textContent = "Reproduciendo el párrafo…";
+        }
+        return;
+      }
+      reiniciarBotonEscucha();
+      usoAudio = true;
+      limpiarResaltadoParrafos();
+      const nodoP = contenedorParrafos.querySelector(`p[data-idx="${indice}"]`);
+      if (nodoP) nodoP.classList.add("leyendo");
+      escuchaActual = { indice, btn: btnEscuchar, estadoOral, audio: audioParrafo };
+      audioParrafo.playbackRate = parseFloat(selectVelocidad.value || "1.0");
+      audioParrafo.onended = () => {
+        if (!escuchaActual || escuchaActual.indice !== indice) return;
+        reiniciarBotonEscucha();
+        estadoOral.textContent = "Ahora repítelo en voz alta y grábate leyéndolo.";
+      };
+      audioParrafo.onerror = () => {
+        if (!escuchaActual || escuchaActual.indice !== indice) return;
+        reiniciarBotonEscucha();
+        estadoOral.textContent = "No se pudo cargar el audio de este párrafo.";
+      };
+      const promesa = audioParrafo.play();
+      if (promesa && promesa.catch) promesa.catch(() => {
+        estadoOral.textContent = "No se pudo reproducir el audio de este párrafo.";
+      });
+      btnEscuchar.textContent = "⏸ Pausar";
+      estadoOral.textContent = "Reproduciendo el párrafo…";
+    }
+
+    let grabadoraActual = null;
+    async function alternarGrabacion(indice, btnGrabar, audioPropio, estadoOral) {
+      if (grabadoraActual && grabadoraActual.indice === indice && grabadoraActual.recorder.state === "recording") {
+        grabadoraActual.recorder.stop();
+        return;
+      }
+      if (grabadoraActual && grabadoraActual.recorder.state === "recording") {
+        estadoOral.textContent = "Primero detén la grabación del otro párrafo.";
+        return;
+      }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
+        estadoOral.textContent = "Este navegador no permite grabar aquí. Prueba abriendo el archivo en Chrome o Edge.";
+        return;
+      }
+      estadoOral.textContent = "Pidiendo permiso para usar el micrófono…";
+      try {
+        reiniciarBotonEscucha();
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const recorder = new MediaRecorder(stream);
+        const partes = [];
+        recorder.ondataavailable = (e) => { if (e.data && e.data.size) partes.push(e.data); };
+        recorder.onstop = () => {
+          stream.getTracks().forEach(t => t.stop());
+          const blob = new Blob(partes, { type: recorder.mimeType || "audio/webm" });
+          if (audioPropio.src) URL.revokeObjectURL(audioPropio.src);
+          audioPropio.src = URL.createObjectURL(blob);
+          audioPropio.style.display = "block";
+          btnGrabar.textContent = "🎙️ Grabar otra vez";
+          btnGrabar.classList.remove("grabando");
+          estadoOral.textContent = "Escúchate y compárate con el audio del párrafo.";
+          grabadoraActual = null;
+        };
+        grabadoraActual = { indice, recorder };
+        recorder.start();
+        btnGrabar.textContent = "⏹ Detener grabación";
+        btnGrabar.classList.add("grabando");
+        estadoOral.textContent = "Grabando… lee el párrafo en voz alta.";
+      } catch (err) {
+        estadoOral.textContent = "No se pudo usar el micrófono (" + (err.name || "error") + "). Ábrelo en Chrome o Edge y acepta el permiso.";
+      }
+    }
 
     function leerParrafo(indice) {
       if (!reproduciendoSecuencia) return;
@@ -649,48 +767,9 @@
       window.speechSynthesis.speak(utterance);
     }
 
-    if ("speechSynthesis" in window) {
-      poblarSelectorVoces();
-      window.speechSynthesis.onvoiceschanged = poblarSelectorVoces;
-
-      btnAudioToggle.addEventListener("click", () => {
-        const synth = window.speechSynthesis;
-        if (reproduciendoSecuencia && !synth.paused) {
-          synth.pause();
-          btnAudioToggle.textContent = "▶️ Reanudar";
-          return;
-        }
-        if (reproduciendoSecuencia && synth.paused) {
-          synth.resume();
-          btnAudioToggle.textContent = "⏸ Pausar";
-          return;
-        }
-
-        usoAudio = true;
-        synth.cancel();
-        reproduciendoSecuencia = true;
-        btnAudioToggle.textContent = "⏸ Pausar";
-        btnAudioStop.style.display = "inline-flex";
-        leerParrafo(0);
-      });
-
-      selectVoz.addEventListener("change", () => {
-        if (reproduciendoSecuencia) {
-          detenerAudio();
-        }
-      });
-
-      selectVelocidad.addEventListener("change", () => {
-        if (reproduciendoSecuencia) {
-          detenerAudio();
-        }
-      });
-
-      btnAudioStop.addEventListener("click", detenerAudio);
-      window.addEventListener("beforeunload", detenerAudio);
-    } else {
-      barraAudio.style.display = "none";
-    }
+    selectVelocidad.addEventListener("change", () => {
+      if (escuchaActual) escuchaActual.audio.playbackRate = parseFloat(selectVelocidad.value || "1.0");
+    });
 
     const observador = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting) {
